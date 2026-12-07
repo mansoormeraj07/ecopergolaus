@@ -31,6 +31,29 @@ To actually rank in Dubai, these matter most (in order):
 Do **not** copy text from ecopergola.ae or ecosmartline.com. All three sites are the same
 business; duplicated text means Google picks one and ignores the others.
 
+## Platforms (off-site), legitimate only
+
+| Platform | Action | Owner |
+|---|---|---|
+| Google Search Console | Verified (DNS), sitemap submitted 2026-12-07 | done |
+| Bing Webmaster Tools | Sign in, "Import from Google Search Console" (covers Bing, Yahoo, DuckDuckGo) | Mansoor (2 min) |
+| Google Business Profile | Keep the existing Eco Pergola listing; add photos monthly; posts linking to new guides | Mansoor |
+| Apple Business Connect | Claim the business so it shows in Apple Maps | Mansoor |
+| ecopergola.ae + ecosmartline.com | Footer link to ecopergola.us | Mansoor / web developer |
+| UAE directories | Yellow Pages UAE, ConnectUAE, Houzz, ServiceMarket, Dubizzle services: same name, address, phone | Mansoor |
+| Instagram / Facebook / LinkedIn / Pinterest | Share each new guide and real project photos, link to the page | Mansoor |
+
+Never: bought backlinks, link farms, fake reviews, keyword stuffing, copied competitor text.
+Reviews must come from real customers (ask happy clients to review on Google).
+
+## Automated weekly run
+
+A scheduled task runs every Monday morning (Dubai time). It alternates:
+- odd weeks: write the next guide from the calendar below, build, push to `main` (goes live within 10 min);
+- even weeks: refresh two existing pages (new FAQ, better title/description, internal links),
+  check competitors' pages for topics we don't cover yet, add them to the calendar.
+Each run appends a line to `docs/SEO-LOG.md`.
+
 ## Recurring tasks
 
 | When | Task |
