@@ -103,7 +103,7 @@ def footer():
 <div><h4>Company</h4><ul><li><a href="/about/">About</a></li><li><a href="/projects/">Projects</a></li><li><a href="/areas/">Areas we serve</a></li><li><a href="/guides/">Guides</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy</a></li></ul></div>
 </div>
 <div class="f-big" aria-hidden="true">Eco Pergola</div>
-<div class="f-bottom"><span>&copy; <span data-year>%s</span> %s. All rights reserved.</span><span>Also: %s</span></div>
+<div class="f-bottom"><span>&copy; <span data-year>%s</span> %s. All rights reserved.</span><span>Also: %s</span><span>Developed by <a href="https://heptix.ae/" target="_blank" rel="noopener">Heptix Technologies</a> &middot; <a href="tel:+971589021050">+971 58 902 1050</a></span></div>
 </div></footer>
 <a class="fab" href="%s" aria-label="Chat on WhatsApp" rel="noopener">%s</a>
 <nav class="mbar" aria-label="Quick contact"><a href="tel:%s">%sCall</a><a class="wa" href="%s" rel="noopener">%sWhatsApp</a><a href="/contact/">%sQuote</a></nav>""" % (
