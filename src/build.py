@@ -170,6 +170,7 @@ def page(path, title, desc, body, schema=None, image=None, light=False, noindex=
 <meta property="og:url" content="%(url)s"><meta property="og:image" content="%(image)s"><meta property="og:locale" content="en_AE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#12171a">
+<meta name="msvalidate.01" content="2725906AF4D955A384011A9A158DD5C8">
 %(gsc)s
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">

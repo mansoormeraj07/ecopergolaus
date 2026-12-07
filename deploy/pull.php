@@ -92,5 +92,16 @@ foreach (array_diff($state['files'] ?? [], $new) as $old) {
 @unlink("$tmp/repo.zip"); @rmdir($tmp);
 @mkdir(dirname($STATE), 0755, true);
 file_put_contents($STATE, json_encode(['sha' => $sha, 'files' => $new, 'at' => date('c')]));
+// 3) Tell Bing/Yandex (IndexNow) about the site's URLs
+$keyFile = glob($WEB . '/' . str_repeat('[0-9a-f]', 32) . '.txt');
+$sm = @file_get_contents($WEB . '/sitemap.xml');
+if ($keyFile && $sm && preg_match_all('#<loc>([^<]+)</loc>#', $sm, $mm)) {
+    $payload = json_encode(['host' => 'ecopergola.us', 'key' => basename($keyFile[0], '.txt'),
+        'keyLocation' => 'https://ecopergola.us/' . basename($keyFile[0]), 'urlList' => $mm[1]]);
+    $ch = curl_init('https://api.indexnow.org/indexnow');
+    curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => $payload, CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT => 30, CURLOPT_HTTPHEADER => ['Content-Type: application/json; charset=utf-8']]);
+    curl_exec($ch); logm('IndexNow ping: HTTP ' . curl_getinfo($ch, CURLINFO_HTTP_CODE) . ' (' . count($mm[1]) . ' URLs)'); curl_close($ch);
+}
 logm('deployed ' . substr($sha, 0, 7) . ' (' . count($new) . ' files)');
 echo "deployed $sha\n";
