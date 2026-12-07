@@ -26,7 +26,7 @@ function logm($m) { global $LOG; file_put_contents($LOG, date('Y-m-d H:i:s') . "
 function http_get($url, $ua = 'ecopergola-deploy') {
     $ch = curl_init($url);
     curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_TIMEOUT => 120,
-        CURLOPT_USERAGENT => $ua, CURLOPT_HTTPHEADER => ['Accept: application/vnd.github+json']]);
+        CURLOPT_USERAGENT => $ua, CURLOPT_HTTPHEADER => strpos($url, 'api.github.com') !== false ? ['Accept: application/vnd.github+json'] : []]);
     $body = curl_exec($ch); $code = curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
     return $code === 200 ? $body : false;
 }
@@ -49,6 +49,22 @@ file_put_contents("$tmp/repo.zip", $zipData);
 $zip = new ZipArchive();
 if ($zip->open("$tmp/repo.zip") !== true) { logm('bad zip'); exit(1); }
 
+// 1) Mirror remote images listed by the build, before the new HTML goes live
+$prefix = preg_replace('#/.*$#', '', $zip->getNameIndex(0)) . '/';
+$remote = json_decode((string)$zip->getFromName($prefix . 'public/assets/remote-images.json'), true) ?: [];
+$mirrored = 0;
+foreach ($remote as $local => $url) {
+    if (strpos($local, '/assets/img/r/') !== 0 || strpos($local, '..') !== false) continue;
+    $dest = $WEB . $local;
+    if (is_file($dest) && filesize($dest) > 1000) continue;
+    @mkdir(dirname($dest), 0755, true);
+    $bin = http_get($url, 'Mozilla/5.0 (ecopergola.us image mirror)');
+    if ($bin !== false && strlen($bin) > 1000) { file_put_contents($dest, $bin); @chmod($dest, 0644); $mirrored++; }
+    else logm("image mirror failed: $url");
+}
+if ($mirrored) logm("mirrored $mirrored images");
+
+// 2) Copy public/ into the web root
 $new = [];
 for ($i = 0; $i < $zip->numFiles; $i++) {
     $name = $zip->getNameIndex($i);

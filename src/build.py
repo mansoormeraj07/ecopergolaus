@@ -22,7 +22,18 @@ GA_ID = os.environ.get("GA_ID", "")  # optional GA4 id, e.g. G-XXXXXXX
 
 esc = html.escape
 def strip(s): return re.sub(r"<[^>]+>", "", s)
-def img(key): return IMG.get(key, key)
+REMOTE = {}  # local path -> remote URL, mirrored on the server by deploy/pull.php
+def localize(url):
+    if not url.startswith("http"):
+        return url
+    if "unsplash.com/photo-" in url:
+        name = re.search(r"photo-([\w-]+)", url).group(1) + ".jpg"
+    else:
+        name = url.rsplit("/", 1)[1].split("?")[0]
+    local = "/assets/img/r/" + name
+    REMOTE[local] = url
+    return local
+def img(key): return localize(IMG.get(key, key))
 
 SVG = {
  "wa": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2 0 12 0 5.5 0 .2 5.3.2 11.8c0 2.1.5 4.1 1.6 5.9L.1 24l6.5-1.7c1.7.9 3.6 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.6-8.3z"/></svg>',
@@ -108,7 +119,7 @@ def org_schema():
         "legalName": SITE["legal"],
         "url": BASE + "/",
         "logo": BASE + "/assets/img/logo.svg",
-        "image": IMG["louvered"],
+        "image": BASE + img("louvered"),
         "telephone": SITE["phone"],
         "email": SITE["email"],
         "address": {"@type": "PostalAddress", "streetAddress": SITE["street"], "addressLocality": "Dubai",
@@ -132,9 +143,10 @@ def faq_schema(faqs):
 
 def page(path, title, desc, body, schema=None, image=None, light=False, noindex=False, prio="0.7", og_type="website"):
     url = BASE + path
-    image = image or IMG["louvered"]
+    image = image or img("louvered")
+    if image.startswith("/"): image = BASE + image
     schemas = [org_schema()] + (schema or [])
-    ld = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(s, ensure_ascii=False) for s in schemas)
+    ld = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(s, ensure_ascii=False) for s in schemas).replace('"/assets/img/', '"' + BASE + '/assets/img/')
     gsc = '<meta name="google-site-verification" content="%s">' % esc(GSC_TOKEN) if GSC_TOKEN else ""
     ga = ""
     if GA_ID:
@@ -163,7 +175,6 @@ def page(path, title, desc, body, schema=None, image=None, light=False, noindex=
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://ecopergola.ae"><link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v=%(ver)s">
 <script>document.documentElement.classList.add('js')</script>
@@ -215,7 +226,7 @@ def cta(title="Let’s shade<br>your <em>terrace</em>", text="Free site visit ac
     return """<section class="cta"><div class="cta-bg parallax"><img src="%s" alt="" loading="lazy" width="1600" height="900"></div><div class="cta-lines" aria-hidden="true"></div>
 <div class="wrap"><span class="eyebrow">Free site visit</span><h2 data-lines>%s</h2><p class="lead" style="color:rgba(244,240,232,.8)" data-reveal>%s</p>
 <div class="cta-actions" data-reveal><a class="btn btn--light" href="/contact/">Request a quote %s</a><a class="btn btn--wa" href="%s" rel="noopener">%s %s</a><a class="btn btn--ghost" href="tel:%s">%s Call</a></div></div></section>""" % (
-        IMG["villa_dusk"], title, text, SVG["arrow"], SITE["wa"], SVG["wa"], SITE["phone_display"], SITE["phone"], SVG["phone"])
+        img("villa_dusk"), title, text, SVG["arrow"], SITE["wa"], SVG["wa"], SITE["phone_display"], SITE["phone"], SVG["phone"])
 
 def card(href, image, alt, title, text, n=None):
     num = '<span class="card-num">%s</span>' % n if n else ""
@@ -247,7 +258,7 @@ def marquee():
 def build_home():
     cards = "".join(card("/pergolas/%s/" % p["slug"], p["img"], p["alt"], p["short"], p["card"], "%02d" % (i + 1)) for i, p in enumerate(PERGOLAS))
     proj = "".join('<figure data-reveal><div class="reveal-img"><img src="%s" alt="%s, %s" loading="lazy" width="900" height="675"></div><figcaption><b>%s</b><span class="muted">%s · %s</span></figcaption></figure>' % (
-        u, esc(n), esc(c), esc(n), esc(c), esc(l)) for n, c, l, u in PROJECTS[:5])
+        u, esc(n), esc(c), esc(n), esc(c), esc(l)) for n, c, l, u in [(a, b, c2, localize(d)) for a, b, c2, d in PROJECTS[:5]])
     louvres = "<i></i>" * 12
     blades = "<i></i>" * 14
     body = """
@@ -336,8 +347,8 @@ def build_home():
 </div></section>
 
 %(cta)s
-""" % dict(hero=IMG["waterfront"], louvres=louvres, blades=blades, arrow=SVG["arrow"], wa=SITE["wa"], waicon=SVG["wa"],
-           phone=SITE["phone_display"], cards=cards, process=process_html(), proj=proj, lifestyle=IMG["patio_pool"],
+""" % dict(hero=img("waterfront"), louvres=louvres, blades=blades, arrow=SVG["arrow"], wa=SITE["wa"], waicon=SVG["wa"],
+           phone=SITE["phone_display"], cards=cards, process=process_html(), proj=proj, lifestyle=img("patio_pool"),
            marquee=marquee(), faq=faq_html(GENERAL_FAQ, "Common questions"), cta=cta())
     page("/", "Pergolas Dubai | Louvered & Aluminium Pergolas | Eco Pergola",
          "Louvered, motorised, glass-roof and fixed aluminium pergolas in Dubai. Fabricated in our Al Quoz workshop, installed by our own crew. Free site visit. Call or WhatsApp +971 55 339 9107.",
@@ -448,7 +459,7 @@ def build_guides():
 def build_projects():
     trail = [("Home", "/"), ("Projects", "/projects/")]
     proj = "".join('<figure data-reveal><div class="reveal-img"><img src="%s" alt="%s, %s, %s" loading="lazy" width="900" height="675"></div><figcaption><b>%s</b><span class="muted">%s · %s</span></figcaption></figure>' % (
-        u, esc(n), esc(c), esc(l), esc(n), esc(c), esc(l)) for n, c, l, u in PROJECTS)
+        u, esc(n), esc(c), esc(l), esc(n), esc(c), esc(l)) for n, c, l, u in [(a, b, c2, localize(d)) for a, b, c2, d in PROJECTS])
     body = phero(trail, "Selected <em>projects</em>", "Pergolas, curtain walls, doors and windows, handrails and metal works delivered by our team for villas, residential buildings, restaurants and public spaces.", "facade_banner", "", "Our work") + """
 <section class="sec"><div class="wrap"><div class="pgrid">%s</div>
 <p class="mt-l muted">Developers, contractors and consultants we have worked with include Emaar, Dubai Hills Estate, Samana Developers, MAG, Gargash, Dutco Construction, WSP, Khatib &amp; Alami and York Engineering Consultants. More projects are shown on <a href="https://ecopergola.ae/projects" rel="noopener">ecopergola.ae</a>.</p></div></section>%s""" % (proj, cta())
@@ -538,6 +549,7 @@ def build_static():
     write("/site.webmanifest", json.dumps({"name": "Eco Pergola", "short_name": "Eco Pergola", "start_url": "/", "display": "standalone",
                                            "background_color": "#f4f0e8", "theme_color": "#12171a",
                                            "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, indent=1))
+    write("/assets/remote-images.json", json.dumps(REMOTE, indent=1, sort_keys=True))
     if GSC_TOKEN.startswith("google") and GSC_TOKEN.endswith(".html"):
         write("/" + GSC_TOKEN, "google-site-verification: %s" % GSC_TOKEN)
 
