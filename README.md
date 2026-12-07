@@ -18,7 +18,20 @@ Edit `src/data.py`, run `python3 src/build.py`, commit and push to `main`.
 (If you only push `src/`, the GitHub Action rebuilds `public/` for you.)
 The cPanel cron job runs `deploy/deploy.sh` every 10 minutes and publishes any new commit.
 
-## cPanel setup (one time)
+## cPanel setup used on this account (no SSH)
+
+The hosting account has no shell, so deployment is `deploy/pull.php` (pure PHP):
+it checks the latest commit on `main`, downloads the zip from GitHub and copies `public/`
+into `~/public_html`. Cron Jobs entry (every 10 minutes):
+
+```
+*/10 * * * * /usr/local/bin/php $HOME/deploy/pull.php >/dev/null 2>&1
+```
+
+Copy `deploy/pull.php` to `~/deploy/pull.php` on the server once. Log: `~/logs/ecopergola-deploy.log`.
+The previous PHP site was moved to `~/old-site-2026-12-07/` (plus a zip backup).
+
+## Alternative setup with SSH (one time)
 
 1. **Terminal** (or SSH):
    ```bash
