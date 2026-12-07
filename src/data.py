@@ -1,0 +1,629 @@
+# -*- coding: utf-8 -*-
+"""Site content for ecopergola.us.
+
+All facts here come from the company's own sites (ecopergola.ae, ecosmartline.com).
+Do not add testimonials, reviews, ratings, prices or certifications that the
+company has not confirmed.
+"""
+
+SITE = {
+    "name": "Eco Pergola",
+    "legal": "Eco Pergola Technical Services LLC",
+    "url": "https://ecopergola.us",
+    "phone": "+971553399107",
+    "phone_display": "+971 55 339 9107",
+    "wa": "https://wa.me/971553399107",
+    "email": "info@ecopergola.ae",
+    "street": "Al Quoz Industrial Area 3",
+    "city": "Dubai",
+    "country": "AE",
+    "pobox": "390774",
+    "geo": (25.1306, 55.2420),
+    "hours": "Mon to Sat, 8:00 AM to 6:00 PM",
+    "sister": [
+        ("Eco Pergola UAE", "https://ecopergola.ae/"),
+        ("Eco Smart Line", "https://www.ecosmartline.com/"),
+    ],
+}
+
+ECO = "https://ecopergola.ae/uploads/"
+def U(pid, w=1600):
+    return "https://images.unsplash.com/photo-%s?auto=format&fit=crop&w=%d&q=70" % (pid, w)
+
+IMG = {
+    # The company's own photos (hosted on ecopergola.ae)
+    "pergola": ECO + "services/pergolas-5b04f3.webp",
+    "louvered": ECO + "services/louvered-pergolas-54bd51.webp",
+    "motorized": ECO + "services/motorized-pergolas-b1092d-sm.webp",
+    "fixed": ECO + "services/fixed-roof-aluminium-pergolas-65215b-sm.webp",
+    "glassroof": ECO + "services/glass-roof-pergolas-bf4317-sm.webp",
+    "carpark": ECO + "services/car-parking-pergolas-c65755-sm.webp",
+    "commercial": ECO + "services/restaurant-and-commercial-pergolas-c4ca14.webp",
+    "waterfront": ECO + "site/banner-projects-projects-page-7e7acf.webp",
+    "facade_banner": ECO + "site/banner-services-services-page-cf1d59.webp",
+    "curtain": ECO + "services/curtain-walls-8af3c9-sm.webp",
+    "doors": ECO + "services/doors-and-windows-7b7128-sm.webp",
+    "metal": ECO + "services/architectural-metal-works-724b33-sm.webp",
+    "skylight": ECO + "services/skylights-domes-751f26-sm.webp",
+    "cladding": ECO + "services/cladding-works-fb684e-sm.webp",
+    "handrail": ECO + "services/handrails-e01879-sm.webp",
+    "partition": ECO + "services/glass-partitions-755054-sm.webp",
+    "louvers": ECO + "services/louvers-a27357-sm.webp",
+    "shower": ECO + "services/shower-enclosures-ae4fb0-sm.webp",
+    # Licensed stock (Unsplash License) for lifestyle and context
+    "villa_pool": U("1613977257363-707ba9348227"),
+    "villa_pool2": U("1613977257592-4871e5fcd7c4"),
+    "villa_white": U("1613490493576-7fde63acd811"),
+    "villa_glass": U("1582268611958-ebfd161ef9cf"),
+    "villa_dusk": U("1512917774080-9991f1c4c750"),
+    "villa_sky": U("1600596542815-ffad4c1539a9"),
+    "patio_pool": U("1766603636766-1f4662469448"),
+    "patio_couch": U("1696846912973-3233cc80bf86"),
+    "family_cafe": U("1788946858958-949e1ffa13d4"),
+    "child_patio": U("1785451154851-f452227a4cf7"),
+    "pool_table": U("1692736933760-8a8a9b8c1b6f"),
+    "golden_pool": U("1544984243-ec57ea16fe25"),
+}
+
+PROJECTS = [
+    ("Neem Lounge Restaurant & Cafe", "Pergolas", "Commercial", ECO + "projects/24/neem-lounge-restaurant-cafe-dadb4c-sm.webp"),
+    ("Jaydeep Villa", "Doors and windows", "Dubai Hills", ECO + "projects/4/jaydeep-villa-8b9302-sm.webp"),
+    ("Fairway Villa B4", "Curtain walls", "Dubai Hills", ECO + "projects/18/fairyway-villa-b4-dubai-hills-b1b350-sm.webp"),
+    ("Address Hillcrest", "Handrails", "Dubai Hills", ECO + "projects/15/address-hillcrest-dubai-hills-7753fe-sm.webp"),
+    ("Emerald Hills Villa", "Handrails", "Dubai", ECO + "projects/26/emerald-hills-villa-120691-sm.webp"),
+    ("C038 Residential Building", "Curtain walls", "Dubai", ECO + "projects/25/c038-residential-building-7130bd-sm.webp"),
+    ("Private Villa", "Architectural metal works", "Dubai", ECO + "projects/19/private-villa-b697bb-sm.webp"),
+    ("Private Villa", "Curtain walls", "Dubai", ECO + "projects/20/private-villa-438eb6-sm.webp"),
+    ("Sharjah National Park", "Handrails", "Sharjah", ECO + "projects/16/sharjah-national-park-a74e78-sm.webp"),
+    ("Art Living Center", "Handrails", "Dubai", ECO + "projects/17/art-living-center-bc37a0-sm.webp"),
+]
+
+PROCESS = [
+    ("Free site visit", "We come to the villa, roof or restaurant, measure, check the slab and fixing points, and talk through how you want to use the space."),
+    ("Drawings and written quote", "You get an itemised quotation with a drawing, so you can compare options such as louvered against fixed or glass roofs."),
+    ("Community approval", "Many Dubai communities need a no-objection letter before outdoor structures go up. We prepare the drawings for your submission."),
+    ("Fabrication in Al Quoz", "Profiles are cut, assembled and powder coated in our own workshop in Al Quoz Industrial Area 3, then labelled for site."),
+    ("Installation by our own crew", "Our installers fit the structure, anchors, gutters, motors and lighting. A typical villa pergola goes up in two to four days."),
+    ("Handover and aftercare", "We show you the controls and cleaning routine, and we service motors, seals, gutters and lighting afterwards."),
+]
+
+AREAS_ALL = ["Palm Jumeirah", "Dubai Hills Estate", "Arabian Ranches", "Emirates Hills", "Jumeirah", "Al Barsha",
+             "Business Bay", "Dubai Marina", "Jumeirah Golf Estates", "Tilal Al Ghaf", "Mudon", "DAMAC Hills",
+             "Al Furjan", "The Springs & Meadows", "Jumeirah Village", "Downtown Dubai"]
+
+GENERAL_FAQ = [
+    ("Is a pergola waterproof?", "It depends on the roof. A glass or solid roof keeps rain out. A louvered roof, when closed, sends normal rain into gutters hidden in the beams and posts. A slatted roof gives shade only. The sides stay open unless you add zip screens or glass."),
+    ("How much does a pergola cost in Dubai?", "Price depends on the covered area, the roof type, how many motors and modules are needed, the span between posts, the finish and extras such as LED lighting, heaters or side screens. We give a written, itemised quote after a free site visit. If you send photos and rough sizes on WhatsApp we can give an early budget range."),
+    ("Do I need permission to build a pergola?", "Many Dubai communities and master developers ask for a no-objection letter before an outdoor structure is installed. We prepare the drawings you need for that submission."),
+    ("How long does it take?", "Measuring, drawings and fabrication usually take a few weeks after drawings are approved. Installation of a typical villa pergola on site takes two to four days. Your quotation confirms the timeline."),
+]
+
+# ---------------------------------------------------------------------------
+# Pergola product pages
+# ---------------------------------------------------------------------------
+PERGOLAS = [
+  {
+    "slug": "louvered-pergola-dubai",
+    "short": "Louvered pergolas",
+    "title": "Louvered Pergola Dubai | Bioclimatic Aluminium Pergolas",
+    "desc": "Bioclimatic louvered aluminium pergolas made in Al Quoz and installed across Dubai. Blades rotate up to about 135°, hidden gutters, rain sensors. Free site visit.",
+    "h1": "Louvered pergolas<br>that follow the <em>sun</em>",
+    "lead": "A roof of aluminium blades that you turn open for air and winter sun, or close for full shade and shelter from light rain. Made in our Al Quoz workshop and fitted by our own crew.",
+    "img": "louvered", "alt": "Louvered aluminium pergola with LED lighting over a waterfront terrace in Dubai",
+    "card": "Rotating aluminium blades for shade, airflow and rain cover.",
+    "body": """
+<h2>Why louvered roofs suit Dubai</h2>
+<p>Most of the year a Dubai terrace needs two different things at different times of day. At midday you want deep shade. In the evening and through the cooler months you want air moving and some sky overhead. A fixed roof can only do one of those. A louvered, or bioclimatic, pergola does both, because the roof blades rotate together from fully closed to about 135 degrees.</p>
+<p>When the blades are partly open, hot air rises out through the roof instead of collecting underneath, so the space feels cooler than under a solid cover. When they are closed, they overlap and send rain into channels on each blade and then into gutters hidden inside the beams and posts.</p>
+
+<h2>What is included</h2>
+<ul>
+<li>Extruded aluminium blades between two structural beams, with stainless steel fixings</li>
+<li>Blade rotation from closed to about 135 degrees</li>
+<li>Integrated gutters and downpipes concealed in the frame</li>
+<li>Powder coating in any RAL colour, or a wood-effect finish, chosen for strong UV resistance</li>
+<li>Posts anchored to your slab or to new footings sized for the structure and local wind</li>
+</ul>
+
+<h2>Wall-mounted or freestanding</h2>
+<p>A wall-mounted louvered pergola fixes to the villa on one side and stands on two or more posts on the other. It works well over a living-room terrace or kitchen door. A freestanding pergola stands on four or more posts and can go anywhere in the garden, beside a pool or on a roof terrace. Large areas are built as several modules side by side, each with its own motor, so you can open one zone and keep another shaded.</p>
+
+<h2>Options you can add now or later</h2>
+<ul class="chips"><li>Motor with remote or wall switch</li><li>App control</li><li>Rain sensor</li><li>Wind sensor</li><li>LED strip lighting</li><li>Infrared heaters</li><li>Ceiling fans</li><li>Misting system</li><li>Vertical zip screens</li><li>Sliding or guillotine glass sides</li></ul>
+<p>Zip screens give shade, privacy and insect protection on the sides. Sliding or guillotine glass turns the pergola into an all-weather room. Because the frame is designed for them, these extras can be added later without changing the structure.</p>
+
+<h2>Built for heat, wind and sand</h2>
+<p>Aluminium does not rust or rot and does not need repainting. We size posts and anchors for wind at your location, which matters on rooftops and open plots. A wind sensor can open the blades automatically in strong gusts, and the blades and gutters are easy to rinse clean after a dusty day.</p>
+<div class="note">Not sure between louvered and fixed? A fixed slatted roof costs less and has no moving parts, which suits car parks or side yards. See our <a href="/guides/louvered-vs-fixed-pergola/">louvered vs fixed pergola guide</a>.</div>
+""",
+    "faqs": [
+      ("Does a louvered pergola keep the rain out?", "With the blades closed, rain runs into the channels on each blade and drains through gutters hidden in the beams and posts, so the area under the roof stays dry in normal rain. The sides stay open unless you add screens or glass."),
+      ("Can it handle Dubai wind and sand?", "Yes, when it is sized and anchored correctly for the site. We calculate the posts and anchors for local wind loads, and an optional wind sensor opens the blades in strong wind. Rinsing the blades and gutters keeps sand from building up."),
+      ("Manual or motorised?", "Small pergolas can use a manual crank. Most clients choose a motor, controlled by a remote, a wall switch or an app, and add a rain sensor that closes the roof automatically."),
+      ("What colours are available?", "Any RAL powder-coat colour, plus wood-effect finishes. Many clients match the pergola to their existing window and door frames."),
+    ] + GENERAL_FAQ[1:3],
+    "related": ["motorized-pergola-dubai", "glass-roof-pergola-dubai", "aluminium-pergola-dubai"],
+  },
+  {
+    "slug": "motorized-pergola-dubai",
+    "short": "Motorised pergolas",
+    "title": "Motorized Pergola Dubai | Remote & App Controlled Louvres",
+    "desc": "Motorised louvered pergolas in Dubai with remote, wall switch or app control, rain and wind sensors, LED lighting and zip screens. Made and installed by our own team.",
+    "h1": "Motorised pergolas,<br>one <em>tap</em> from shade",
+    "lead": "Open the roof for a breeze, close it when the sun climbs or a shower rolls in. A quiet motor turns every blade together, from a remote, a wall switch or your phone.",
+    "img": "motorized", "alt": "Motorised louvered aluminium pergola over a villa patio",
+    "card": "Remote, wall-switch or app control with rain and wind sensors.",
+    "body": """
+<h2>How a motorised pergola works</h2>
+<p>A motorised pergola is a louvered pergola with an electric actuator hidden in the frame. The motor turns all the blades in a module at once, so you can set the roof anywhere from closed to fully open. Bigger roofs are split into modules, each with its own motor, which lets you shade the dining table while leaving the pool edge open.</p>
+<h2>Ways to control it</h2>
+<ul>
+<li><strong>Remote control</strong> for everyday use from the sofa or the pool</li>
+<li><strong>Wall switch</strong> beside the terrace door</li>
+<li><strong>App control</strong> if you want to open or close the roof from anywhere</li>
+</ul>
+<h2>Sensors that look after the roof</h2>
+<p>A <strong>rain sensor</strong> closes the blades as soon as rain starts, so cushions stay dry while you are out. A <strong>wind sensor</strong> can open the blades in strong wind to reduce load on the structure. Both are optional and can be added later.</p>
+<h2>Lighting, heating and comfort</h2>
+<p>Because power is already running to the motor, motorised pergolas are a natural place for LED strip lighting along the beams, infrared heaters for winter nights, ceiling fans or a misting line for summer evenings. Cables run inside the profiles so nothing hangs loose.</p>
+<ul class="chips"><li>LED strips</li><li>Infrared heaters</li><li>Ceiling fans</li><li>Misting</li><li>Zip screens</li><li>Sliding glass</li><li>Guillotine glass</li></ul>
+<h2>Is a motor worth it?</h2>
+<p>For a small pergola that you adjust once a day, a manual crank works. Most villa owners still choose a motor, because the roof gets used far more when changing it takes a second. If you are unsure, ask us to quote both so you can compare.</p>
+""",
+    "faqs": [
+      ("Can I add a motor to a manual pergola later?", "It depends on the system. Some manual louvered roofs can be upgraded, others need new parts. Send us photos of your pergola on WhatsApp and we will tell you what is possible."),
+      ("What happens if the power goes off?", "The blades stay in whatever position they were in. Once power returns, the controls work as normal."),
+      ("Do you repair motors on existing pergolas?", "Yes. We service louvre motors, seals, gutters and lighting, including on pergolas installed by other companies."),
+    ] + GENERAL_FAQ[1:2],
+    "related": ["louvered-pergola-dubai", "commercial-pergola-dubai", "glass-roof-pergola-dubai"],
+  },
+  {
+    "slug": "aluminium-pergola-dubai",
+    "short": "Fixed-roof aluminium pergolas",
+    "title": "Aluminium Pergola Dubai | Fixed Roof & Slatted Pergolas",
+    "desc": "Fixed-roof and slatted aluminium pergolas for Dubai villas, gardens and roof terraces. Powder-coated or wood-effect, no rot, no repainting. Free site visit and quote.",
+    "h1": "Fixed aluminium pergolas,<br><em>simple</em> and lasting",
+    "lead": "Slatted or solid aluminium roofs with no moving parts. A sensible choice when you want reliable shade over a garden seat, side yard or roof terrace for the long run.",
+    "img": "fixed", "alt": "Grey aluminium pergola over a villa garden seating area",
+    "card": "Slatted or solid roofs with no moving parts.",
+    "body": """
+<h2>Two kinds of fixed roof</h2>
+<p><strong>Slatted roofs</strong> use aluminium slats set at a fixed spacing and angle. They cut glare and heat but let air through, and they give shade rather than rain cover. <strong>Solid roofs</strong> use insulated or flat aluminium panels with a slight fall to a gutter, so they keep rain off as well as sun.</p>
+<h2>Why aluminium instead of timber</h2>
+<p>Timber pergolas look warm on day one, then crack, warp and fade in UAE sun. Powder-coated aluminium will not rot, warp or need repainting. If you like the look of wood, we can finish the profiles in a wood-effect coating that keeps its colour.</p>
+<h2>Where fixed pergolas work best</h2>
+<ul>
+<li>Garden seating and outdoor kitchens that need all-day shade</li>
+<li>Roof terraces in apartment buildings and townhouses</li>
+<li>Side yards and walkways between the villa and the boundary wall</li>
+<li>Car parking, where a simple slatted or solid roof is enough</li>
+</ul>
+<h2>Details that make a difference</h2>
+<p>We hide gutters in the frame, use stainless steel fixings, and match colour and line to your existing doors and windows so the pergola looks like part of the house. LED strips, fans and side screens can be fitted to a fixed pergola just as they can to a louvered one.</p>
+<div class="note">If you want the option to open the roof in winter, compare this with a <a href="/pergolas/louvered-pergola-dubai/">louvered pergola</a>.</div>
+""",
+    "faqs": [
+      ("Is a fixed aluminium pergola cheaper than a louvered one?", "Usually yes, because it has no blades to rotate and no motor. It is a good choice where you only need fixed shade."),
+      ("Can a fixed pergola keep out rain?", "A solid panel roof with a gutter keeps out rain. A slatted roof gives shade and airflow but lets rain through."),
+      ("Will it fade?", "We use powder coatings selected for strong UV resistance, in any RAL colour or a wood effect."),
+    ] + GENERAL_FAQ[2:4],
+    "related": ["louvered-pergola-dubai", "car-parking-pergola-dubai", "glass-roof-pergola-dubai"],
+  },
+  {
+    "slug": "glass-roof-pergola-dubai",
+    "short": "Glass roof pergolas",
+    "title": "Glass Roof Pergola Dubai | Laminated & Tinted Glass Canopies",
+    "desc": "Glass roof pergolas in Dubai: laminated or tinted glass on slim aluminium frames. Keep the light and the sky, keep out dust and rain. Free site visit and written quote.",
+    "h1": "Glass roof pergolas,<br>light <em>without</em> the dust",
+    "lead": "Laminated or tinted glass on a slim aluminium frame. You keep the daylight and the view of the sky, and the space below stays clear of rain and blown sand.",
+    "img": "glassroof", "alt": "Glass roof with an aluminium grid frame letting daylight in",
+    "card": "Laminated or tinted glass on a slim aluminium frame.",
+    "body": """
+<h2>When a glass roof is the right choice</h2>
+<p>Glass roofs suit spaces where daylight matters as much as shelter: a breakfast area next to the kitchen, a link between two parts of the villa, or a terrace that would otherwise darken the rooms behind it. They also suit spaces that you want to keep clean, because dust and leaves land on the glass rather than on your furniture.</p>
+<h2>Glass and frame</h2>
+<ul>
+<li>Laminated safety glass, so the panes hold together if broken</li>
+<li>Tinted or solar-control options to reduce heat and glare</li>
+<li>Slim powder-coated aluminium framing with concealed drainage</li>
+<li>Roof fall designed so water runs to a hidden gutter</li>
+</ul>
+<h2>Managing heat under glass</h2>
+<p>Clear glass in full Dubai sun can get hot underneath. We usually combine glass roofs with tinted or solar-control glass, external or internal shading, ceiling fans or open sides. If you need adjustable shade, a <a href="/pergolas/louvered-pergola-dubai/">louvered roof</a> or a mix of the two may work better. We will talk you through it at the site visit.</p>
+<h2>Turning it into a glass room</h2>
+<p>Add sliding or guillotine glass between the posts and a glass roof pergola becomes a sun room you can use through the winter months. Our sister company <a href="https://www.ecosmartline.com/glass-rooms-dubai" rel="noopener">Eco Smart Line</a> also builds full glass rooms.</p>
+""",
+    "faqs": [
+      ("Does a glass roof make the space too hot?", "Clear glass can. We recommend tinted or solar-control glass and good airflow, and we can add fans or shading. A louvered roof is the better choice if you need full shade at midday."),
+      ("How do I clean a glass roof?", "Rinse it with water and a soft brush or squeegee. Rain helps, and the slope sends water and dirt to the gutter."),
+      ("Is the glass safe?", "We use laminated glass for roofs, so if a pane is broken the pieces stay bonded to the interlayer."),
+    ] + GENERAL_FAQ[1:3],
+    "related": ["louvered-pergola-dubai", "aluminium-pergola-dubai", "commercial-pergola-dubai"],
+  },
+  {
+    "slug": "car-parking-pergola-dubai",
+    "short": "Car parking pergolas",
+    "title": "Car Parking Pergola Dubai | Aluminium Carport Shades",
+    "desc": "Aluminium car parking pergolas and carport shades for Dubai villas and buildings. Slatted or solid roofs sized for wind, powder coated in any colour. Free site visit.",
+    "h1": "Car parking pergolas<br>that <em>match</em> the house",
+    "lead": "A cleaner, longer-lasting alternative to fabric car shades. Aluminium slatted or solid roofs, sized for wind and finished to match your villa.",
+    "img": "carpark", "alt": "Aluminium canopy at a building entrance in Dubai",
+    "card": "Aluminium carports sized for wind, finished to match.",
+    "body": """
+<h2>Shade for the car, not a tent in the driveway</h2>
+<p>Fabric car shades are cheap and quick, but they fade, sag and tear in UAE sun and wind. An aluminium car parking pergola is a permanent structure designed around your driveway, with the same colour and lines as your gate, windows and doors.</p>
+<h2>Roof options</h2>
+<ul>
+<li><strong>Slatted aluminium</strong> for shade and airflow</li>
+<li><strong>Solid aluminium panels</strong> to keep off rain, bird droppings and falling leaves</li>
+<li><strong>Glass</strong> where light into the house matters</li>
+</ul>
+<h2>Structure and approvals</h2>
+<p>Driveway pergolas often need long spans so you can open doors and turn easily. We size posts and beams for that span and for local wind, and anchor them into the slab or new footings. Car parking structures are visible from the street, so community approval is common. We prepare the drawings for your submission.</p>
+<h2>Useful extras</h2>
+<ul class="chips"><li>LED downlights</li><li>Hidden gutters and downpipes</li><li>Wood-effect finish</li><li>Side screens</li><li>Multiple bays</li></ul>
+""",
+    "faqs": [
+      ("How many cars can one pergola cover?", "As many as your plot allows. We design single, double and multi-bay structures, keeping posts out of the way of doors and turning space."),
+      ("Can you build car parking pergolas for buildings and offices?", "Yes. We also build canopies and shade structures for commercial and residential buildings."),
+    ] + GENERAL_FAQ[1:4],
+    "related": ["aluminium-pergola-dubai", "commercial-pergola-dubai", "louvered-pergola-dubai"],
+  },
+  {
+    "slug": "commercial-pergola-dubai",
+    "short": "Restaurant & commercial pergolas",
+    "title": "Commercial & Restaurant Pergola Dubai | Outdoor Seating Covers",
+    "desc": "Louvered and fixed aluminium pergolas for Dubai restaurants, cafes, hotels and offices. Extend outdoor seating through the year with lighting, heaters, fans and screens.",
+    "h1": "Pergolas for restaurants,<br>cafes and <em>terraces</em>",
+    "lead": "Outdoor covers that let you seat guests for more of the year. Louvered or fixed aluminium roofs with lighting, heaters, fans and side screens, built by a team that also fabricates in Dubai.",
+    "img": "commercial", "alt": "Outdoor terrace seating with glass balustrade overlooking the Dubai skyline",
+    "card": "Outdoor seating covers for restaurants, cafes and offices.",
+    "body": """
+<h2>More covers, more months</h2>
+<p>An uncovered terrace in Dubai is busy for part of the year and empty for the rest. A pergola with an adjustable roof, side screens and a few well-placed fans or heaters lets you seat guests outside for far longer. We built the outdoor pergola at <strong>Neem Lounge Restaurant &amp; Cafe</strong>, among other commercial work.</p>
+<h2>What commercial clients usually choose</h2>
+<ul>
+<li>Motorised louvered roofs split into zones, so one area can open while another stays closed</li>
+<li>Zip screens or glass on the sides to block wind, dust and insects</li>
+<li>LED lighting for evening service, and infrared heaters for winter</li>
+<li>Misting or fans for hot evenings</li>
+<li>Finishes that match your brand and building</li>
+</ul>
+<h2>Working around your operation</h2>
+<p>We plan fabrication in our Al Quoz workshop so that time on site is short, and we can schedule installation to suit trading hours where possible. Commercial projects often need landlord, mall or authority approval; we provide drawings and technical details for those submissions.</p>
+<h2>Beyond pergolas</h2>
+<p>We also handle glass balustrades, partitions, aluminium doors and windows, louvers and cladding, so one contractor can take care of the whole outdoor front. See all <a href="/services/">services</a>.</p>
+""",
+    "faqs": [
+      ("Can you install on a rooftop or podium?", "Yes. We check the slab and fixing points first and size posts and anchors for wind at height."),
+      ("Can you work outside opening hours?", "We plan installation to keep disruption low, and can discuss phased or out-of-hours work for your site."),
+      ("Do you service pergolas you did not install?", "Yes. We repair and service louvre motors, seals, gutters and lighting, and recoat or replace damaged aluminium parts."),
+    ] + GENERAL_FAQ[1:2],
+    "related": ["motorized-pergola-dubai", "louvered-pergola-dubai", "glass-roof-pergola-dubai"],
+  },
+]
+
+# ---------------------------------------------------------------------------
+# Other services (the company's aluminium and glass work)
+# ---------------------------------------------------------------------------
+SERVICES = [
+  {
+    "slug": "aluminium-doors-windows-dubai", "short": "Aluminium doors & windows",
+    "title": "Aluminium Doors and Windows Dubai | Sliding, Hinged, Casement",
+    "desc": "Made-to-measure aluminium sliding doors, hinged doors and casement or top-hung windows in Dubai, using systems such as Schüco, Alumil and Gutmann. Free site visit.",
+    "h1": "Aluminium doors<br>and <em>windows</em>",
+    "lead": "Made-to-measure sliding systems, hinged doors and casement or top-hung windows for villas and buildings, fabricated in Al Quoz and installed by our own crew.",
+    "img": "doors", "alt": "Aluminium glass entrance door with sliding and top-hung windows",
+    "card": "Sliding, hinged and casement systems made to measure.",
+    "body": """
+<h2>Systems we fabricate</h2>
+<ul><li>Sliding and lift-and-slide doors for terraces and pool fronts</li><li>Hinged entrance and garden doors</li><li>Casement and top-hung windows</li><li>Fixed glazing and combinations of the above</li></ul>
+<p>We work with recognised aluminium systems including Schüco, Gutmann, Alumil, EFP by Kömmerling and Altest, and choose glass for heat, sound and safety requirements on each opening.</p>
+<h2>Matching your pergola</h2>
+<p>When doors, windows and a pergola come from the same workshop, the colours, sightlines and hardware match. Many clients replace their terrace doors at the same time as adding a pergola outside them.</p>
+<h2>From survey to handover</h2>
+<p>We measure on site, prepare shop drawings, fabricate and glaze in Al Quoz, then install and seal. Recent work includes doors and windows at Jaydeep Villa in Dubai Hills.</p>
+""",
+    "faqs": [("Which aluminium brands do you use?", "We work with systems including Schüco, Gutmann, Alumil, EFP by Kömmerling and Altest. The right one depends on the size of the opening, performance needs and budget."),
+             ("Can you replace old doors without major works?", "In many cases yes. We assess the existing openings at the site visit and explain what is involved.")],
+    "related": ["curtain-walls-dubai", "glass-handrails-dubai", "skylights-dubai"],
+  },
+  {
+    "slug": "curtain-walls-dubai", "short": "Curtain walls",
+    "title": "Curtain Wall Dubai | Aluminium & Glass Facades",
+    "desc": "Aluminium and glass curtain walls for Dubai offices, showrooms and residential buildings. Stick and unitised systems, solar-control glass, shop drawings to installation.",
+    "h1": "Aluminium and glass<br><em>curtain</em> walls",
+    "lead": "Stick and unitised curtain wall systems for offices, showrooms, villas and residential buildings, from shop drawings to fabrication and installation.",
+    "img": "curtain", "alt": "Glass curtain wall building facing the Dubai skyline at sunset",
+    "card": "Stick and unitised glazing for villas and buildings.",
+    "body": """
+<h2>What we deliver</h2>
+<ul><li>Stick and unitised curtain wall systems</li><li>Double-glazed, laminated and solar-control glass</li><li>Shop drawings checked against the architect's plans</li><li>Fabrication in our Al Quoz workshop and installation by our crew</li><li>Water and air tightness checks as part of handover</li></ul>
+<h2>Recent work</h2>
+<p>Our curtain wall projects include the C038 residential building and private villas in Dubai Hills, including Fairway Villa B4.</p>
+<h2>Working with consultants and contractors</h2>
+<p>We regularly work alongside main contractors and consultants, and we are certified to ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018.</p>
+""",
+    "faqs": [("Do you work on villas as well as buildings?", "Yes. Many of our curtain wall projects are large glazed elevations on private villas."),
+             ("Do you prepare shop drawings?", "Yes. We prepare shop drawings and check them against the architect's plans before fabrication.")],
+    "related": ["aluminium-doors-windows-dubai", "cladding-dubai", "skylights-dubai"],
+  },
+  {
+    "slug": "glass-handrails-dubai", "short": "Glass handrails & balustrades",
+    "title": "Glass Handrails Dubai | Glass & Stainless Steel Balustrades",
+    "desc": "Glass and stainless steel handrails and balustrades for staircases, balconies, terraces and mezzanines in Dubai. Fabricated and installed by our own team.",
+    "h1": "Glass handrails<br>and <em>balustrades</em>",
+    "lead": "Glass and stainless steel handrails for staircases, balconies, pool terraces and mezzanines, installed across homes, hotels and public spaces.",
+    "img": "handrail", "alt": "Glass staircase handrail with a stainless steel top rail",
+    "card": "Glass and stainless steel for stairs, balconies and terraces.",
+    "body": """
+<h2>Options</h2>
+<ul><li>Frameless glass balustrades in channel or spigot fixings</li><li>Glass with stainless steel top rails or handrails</li><li>Stainless steel post-and-rail systems</li></ul>
+<h2>Where we have installed them</h2>
+<p>Handrail projects include Address Hillcrest in Dubai Hills, Emerald Hills Villa, Art Living Center and Sharjah National Park.</p>
+<h2>Around pergolas and pools</h2>
+<p>Roof terraces with a new pergola often need a balustrade too. Doing both together means one set of drawings for approval and one crew on site.</p>
+""",
+    "faqs": [("Is frameless glass safe for balconies?", "We use toughened laminated glass and fixings designed for balustrade loads, so the panels stay in place even if one ply breaks.")],
+    "related": ["glass-partitions-dubai", "curtain-walls-dubai", "aluminium-doors-windows-dubai"],
+  },
+  {
+    "slug": "skylights-dubai", "short": "Skylights & domes",
+    "title": "Skylights Dubai | Glass Skylights, Domes & Walk-on Glass",
+    "desc": "Glass skylights and domes with aluminium framing for Dubai villas, lobbies and atriums. Fixed, walk-on and atrium skylights fabricated and installed by our team.",
+    "h1": "Skylights and<br>glass <em>domes</em>",
+    "lead": "Aluminium-framed glass skylights that bring daylight into stairwells, lobbies, atriums and the middle of deep villa plans.",
+    "img": "skylight", "alt": "Rectangular glass skylight with an aluminium grid frame",
+    "card": "Fixed, walk-on and atrium skylights with aluminium frames.",
+    "body": """
+<h2>Types</h2>
+<ul><li>Fixed flat and pitched skylights</li><li>Walk-on glass panels</li><li>Atrium roofs and domes</li></ul>
+<h2>Keeping heat and water out</h2>
+<p>We use solar-control and laminated glass, drain the frame properly and test for water tightness, because a skylight that leaks or overheats a room is worse than none.</p>
+""",
+    "faqs": [("Will a skylight make my room hot?", "We specify solar-control glass and size the opening for the room, so you get daylight without excessive heat.")],
+    "related": ["glass-roof-pergola-dubai", "curtain-walls-dubai", "aluminium-doors-windows-dubai"],
+  },
+  {
+    "slug": "glass-partitions-dubai", "short": "Glass partitions",
+    "title": "Glass Partitions Dubai | Frameless & Slim-Frame Office Glass",
+    "desc": "Framed and frameless glass partitions for Dubai offices and homes. Divide space and keep natural light, with slim black frames or frameless glass.",
+    "h1": "Glass <em>partitions</em><br>for offices and homes",
+    "lead": "Frameless and slim-frame glass partitions that divide space while keeping natural light moving through it.",
+    "img": "partition", "alt": "Black-framed glass partition around an executive office",
+    "card": "Frameless and slim-frame glass that keeps the light.",
+    "body": """
+<h2>Options</h2>
+<ul><li>Frameless glass with minimal channels</li><li>Slim aluminium frames, including black finishes</li><li>Glass doors: hinged, pivot and sliding</li><li>Clear, frosted and tinted glass</li></ul>
+<h2>Homes and offices</h2>
+<p>In offices, glass partitions create meeting rooms without cutting off daylight. At home they are used for studies, wine rooms and kitchen screens.</p>
+""",
+    "faqs": [("Can you add privacy?", "Yes. Frosted glass, manifestation bands or tinted glass give privacy where it is needed.")],
+    "related": ["shower-enclosures-dubai", "glass-handrails-dubai", "aluminium-doors-windows-dubai"],
+  },
+  {
+    "slug": "aluminium-louvers-dubai", "short": "Aluminium louvers",
+    "title": "Aluminium Louvers Dubai | Sunbreakers & Screening",
+    "desc": "Aluminium louvers and sunbreakers in Dubai for ventilation, plant screening and facade shading. Fixed-blade systems, powder coated to match.",
+    "h1": "Aluminium louvers<br>and <em>sunbreakers</em>",
+    "lead": "Fixed-blade aluminium louvers for facade shading, ventilation and hiding plant equipment, finished to match the building.",
+    "img": "louvers", "alt": "Aluminium louver panel with horizontal blades",
+    "card": "Shading, ventilation and plant screening.",
+    "body": """
+<h2>Uses</h2>
+<ul><li>Sunbreakers to shade glazing and cut solar gain</li><li>Screens for AC units and plant areas</li><li>Ventilation louvers for car parks and service rooms</li><li>Privacy screens on terraces and boundary walls</li></ul>
+<h2>Finish</h2>
+<p>Louvers are powder coated in any RAL colour or a wood effect, and can match a pergola built alongside them.</p>
+""",
+    "faqs": [("Are these the same as a louvered pergola?", "No. These louvers have fixed blades and are used on walls and facades. A louvered pergola has a roof of blades that rotate.")],
+    "related": ["louvered-pergola-dubai", "cladding-dubai", "architectural-metal-works-dubai"],
+  },
+  {
+    "slug": "cladding-dubai", "short": "Cladding",
+    "title": "Cladding Dubai | ACP & Metal Panel Facades for Villas",
+    "desc": "Aluminium composite (ACP) and metal panel cladding for villa and commercial facades in Dubai, fabricated and installed by our own team.",
+    "h1": "Aluminium and<br>metal <em>cladding</em>",
+    "lead": "Aluminium composite and metal panel cladding for villa entrances, feature walls and commercial facades.",
+    "img": "cladding", "alt": "Grey and white aluminium composite cladding on a modern villa entrance",
+    "card": "ACP and metal panel facades.",
+    "body": """
+<h2>What we install</h2>
+<ul><li>Aluminium composite panels (ACP)</li><li>Solid aluminium and metal panels</li><li>Feature walls, fascias and soffits</li></ul>
+<p>We prepare drawings, fabricate panels and subframes in Al Quoz and install with our own crew.</p>
+""",
+    "faqs": [("Can cladding match my pergola?", "Yes. We can coordinate colours and lines so cladding, pergola and windows read as one design.")],
+    "related": ["curtain-walls-dubai", "aluminium-louvers-dubai", "architectural-metal-works-dubai"],
+  },
+  {
+    "slug": "architectural-metal-works-dubai", "short": "Architectural metal works",
+    "title": "Architectural Metal Works Dubai | Screens, Canopies, Fabrication",
+    "desc": "Perforated screens, canopies and custom steel and aluminium fabrication in Dubai, made in our Al Quoz workshop.",
+    "h1": "Architectural<br><em>metal</em> works",
+    "lead": "Perforated screens, entrance canopies and custom steel and aluminium pieces, made in our own Al Quoz workshop.",
+    "img": "metal", "alt": "Perforated metal facade screens and an aluminium canopy",
+    "card": "Screens, canopies and custom fabrication.",
+    "body": """
+<h2>Typical work</h2>
+<ul><li>Perforated and laser-cut screens</li><li>Entrance and walkway canopies</li><li>Custom gates, frames and features in steel and aluminium</li></ul>
+<p>Because we fabricate in-house, we can take a designer's sketch through drawings to a finished, installed piece.</p>
+""",
+    "faqs": [("Can you make one-off pieces?", "Yes. Send us drawings or a sketch and we will advise on materials and fabrication.")],
+    "related": ["aluminium-louvers-dubai", "cladding-dubai", "car-parking-pergola-dubai"],
+  },
+  {
+    "slug": "shower-enclosures-dubai", "short": "Shower enclosures",
+    "title": "Shower Enclosures Dubai | Frameless Glass Shower Screens",
+    "desc": "Frameless and semi-framed glass shower enclosures in Dubai: corner, walk-in and in-line, in clear, tinted or frosted glass with black or chrome hardware.",
+    "h1": "Frameless shower<br><em>enclosures</em>",
+    "lead": "Frameless and semi-framed shower glass made to measure: corner, walk-in and in-line, in clear, tinted or frosted glass.",
+    "img": "shower", "alt": "Frameless glass shower enclosure with black hardware",
+    "card": "Frameless, corner and walk-in shower glass.",
+    "body": """
+<h2>Options</h2>
+<ul><li>Frameless, semi-framed and walk-in screens</li><li>Corner and in-line enclosures</li><li>Clear, tinted or frosted toughened glass</li><li>Black, chrome or brushed hardware</li></ul>
+<p>We measure each opening, because walls and floors are rarely perfectly square, and fit the glass with seals that keep water inside.</p>
+""",
+    "faqs": [("How long does it take?", "After measuring, the glass is cut and toughened to size, then installed in a short visit. We confirm timing with your quote.")],
+    "related": ["glass-partitions-dubai", "glass-handrails-dubai", "aluminium-doors-windows-dubai"],
+  },
+]
+
+# ---------------------------------------------------------------------------
+# Area pages
+# ---------------------------------------------------------------------------
+AREAS = [
+  {"slug": "palm-jumeirah", "name": "Palm Jumeirah", "img": "waterfront",
+   "intro": "Beachfront villas on the Palm deal with sea air, open wind and strong reflected light off the water. Pergolas here need careful anchoring and finishes that stand up to salt.",
+   "points": ["Louvered roofs that open for the sea breeze and close for midday sun", "Wind sensors on exposed frond plots", "Powder coatings selected for UV and coastal exposure", "Zip screens or glass on the windward side"],
+   "approval": "Villas on Palm Jumeirah usually need approval from the community or master developer before outdoor structures go up. We prepare the drawings for the submission."},
+  {"slug": "dubai-hills-estate", "name": "Dubai Hills Estate", "img": "villa_pool",
+   "intro": "We have worked on several projects in Dubai Hills Estate, including doors and windows at Jaydeep Villa, curtain walls at Fairway Villa B4 and handrails at Address Hillcrest. Pergolas are a natural next step for garden and pool terraces here.",
+   "points": ["Wall-mounted louvered pergolas over living-room terraces", "Freestanding pergolas beside pools and golf-course gardens", "Colour-matched to existing aluminium frames", "Glass sides to make a winter room"],
+   "approval": "Dubai Hills Estate has design guidelines for exterior changes, and community approval is normally needed. We prepare the drawings for your application."},
+  {"slug": "arabian-ranches", "name": "Arabian Ranches", "img": "patio_pool",
+   "intro": "Arabian Ranches villas have generous gardens but little natural shade. A pergola turns a hot back garden into an outdoor living room for most of the year.",
+   "points": ["Large freestanding louvered roofs split into motorised modules", "Outdoor kitchen and barbecue covers", "Car parking pergolas in the driveway", "LED lighting and fans for evenings"],
+   "approval": "Community approval is commonly required for pergolas and car shades in Arabian Ranches. We provide drawings for the submission."},
+  {"slug": "emirates-hills", "name": "Emirates Hills", "img": "villa_dusk",
+   "intro": "Large plots and custom architecture in Emirates Hills call for pergolas designed around the house rather than picked from a catalogue.",
+   "points": ["Long-span louvered roofs over pool terraces", "Glass roof links between villa wings", "Custom finishes to suit the architecture", "Integrated lighting, heating and screens"],
+   "approval": "Exterior works in Emirates Hills typically need community approval. We prepare the technical drawings."},
+  {"slug": "jumeirah", "name": "Jumeirah", "img": "villa_white",
+   "intro": "Jumeirah villas range from older family homes to new builds, often on tighter plots close to the beach. Pergolas here are about making every metre of garden usable.",
+   "points": ["Wall-mounted pergolas over side and back gardens", "Fixed slatted roofs for side yards", "Car parking pergolas", "Glass roof breakfast areas"],
+   "approval": "Approval requirements vary by plot and building type in Jumeirah. We check what applies at the site visit and prepare drawings if needed."},
+  {"slug": "dubai-marina", "name": "Dubai Marina", "img": "commercial",
+   "intro": "In Dubai Marina the projects are mostly penthouse terraces, podium gardens and restaurant fronts, where wind at height and building rules shape the design.",
+   "points": ["Rooftop and terrace pergolas anchored for wind at height", "Restaurant and cafe outdoor seating covers", "Glass balustrades alongside the pergola", "Compact modules that fit lift and access limits"],
+   "approval": "Terrace and podium works usually need approval from building management or the landlord. We supply drawings and technical details."},
+  {"slug": "damac-hills", "name": "DAMAC Hills", "img": "villa_pool2",
+   "intro": "Townhouses and villas in DAMAC Hills often have compact gardens that face the golf course or parks. A well-sized pergola adds a shaded room without crowding the garden.",
+   "points": ["Wall-mounted louvered pergolas for townhouse gardens", "Fixed roofs for side passages", "Zip screens for privacy", "Lighting for evening use"],
+   "approval": "Community approval is usually needed for pergolas in DAMAC Hills. We prepare the drawings for your request."},
+  {"slug": "jumeirah-golf-estates", "name": "Jumeirah Golf Estates", "img": "golden_pool",
+   "intro": "Villas in Jumeirah Golf Estates open onto fairways and pools, and owners want shade that does not block the view.",
+   "points": ["Slim-profile louvered roofs", "Glass roof pergolas to keep sightlines", "Pool-side freestanding pergolas", "Colour-matched frames"],
+   "approval": "Exterior changes generally need community approval. We provide drawings for the submission."},
+]
+
+# ---------------------------------------------------------------------------
+# Guides (blog). Add new guides here; the SEO plan in docs/ lists upcoming topics.
+# ---------------------------------------------------------------------------
+GUIDES = [
+  {
+    "slug": "pergola-cost-dubai", "date": "2026-12-07", "img": "pergola",
+    "alt": "Grey louvered aluminium pergola over a villa patio in Dubai",
+    "title": "What Affects the Cost of a Pergola in Dubai?",
+    "h1": "What affects the<br>cost of a <em>pergola</em> in Dubai?",
+    "desc": "The seven things that decide the price of a pergola in Dubai, from roof type and size to motors, finishes and community approval, and how to get an accurate quote.",
+    "summary": "Roof type, size, spans, motors, finishes and extras: what really moves the number on a pergola quote.",
+    "body": """
+<p>Ask five companies for a pergola price over the phone and you will get five very different numbers. That is because a pergola is not a product off a shelf. The price comes from a handful of decisions, and once you know what they are, it is much easier to compare quotes fairly.</p>
+<h2 id="roof">1. The type of roof</h2>
+<p>This is the biggest single factor. A fixed slatted aluminium roof is the simplest. A solid panel roof adds gutters and falls. A glass roof adds laminated or tinted glass. A louvered roof adds rotating blades, pivots and drainage channels, and usually a motor. See <a href="/guides/louvered-vs-fixed-pergola/">louvered vs fixed</a> for how to choose.</p>
+<h2 id="size">2. Covered area and spans</h2>
+<p>More square metres means more aluminium, but spans matter just as much. Wide spans between posts need deeper beams, and very large roofs are split into modules. Moving a post to a better spot can sometimes save money without losing anything you care about.</p>
+<h2 id="motors">3. Motors and controls</h2>
+<p>Each module of a motorised louvered roof has its own motor. Remote, wall switch and app control, plus rain and wind sensors, each add a little. On small pergolas, a manual crank is an option.</p>
+<h2 id="finish">4. Finish and colour</h2>
+<p>Standard RAL powder coats and wood-effect finishes are priced differently. Matching an existing window frame colour is usually straightforward.</p>
+<h2 id="extras">5. Extras</h2>
+<p>LED strips, infrared heaters, fans, misting lines, zip screens and sliding or guillotine glass sides are all priced separately. Many can be added later, so you can start with the roof and grow it.</p>
+<h2 id="site">6. The site</h2>
+<p>A ground-floor garden with a good slab is the easy case. Rooftops need fixing points checked and anchors sized for wind at height. Long cable runs to the nearest power point, difficult access or work near a pool all affect the labour.</p>
+<h2 id="approval">7. Drawings and approvals</h2>
+<p>Many Dubai communities require a no-objection letter before you build. A contractor who prepares the drawings for you saves time and avoids rework.</p>
+<h2 id="quote">How to get an accurate quote</h2>
+<ol><li>Send photos of the space and rough measurements on WhatsApp for an early budget range.</li><li>Book a free site visit so the area, slab and fixing points can be measured.</li><li>Ask for an itemised quote with a drawing, so you can see exactly what is included.</li></ol>
+<p>That is how we work at Eco Pergola. <a href="/contact/">Book a free site visit</a>, or message us on WhatsApp with a few photos.</p>
+""",
+  },
+  {
+    "slug": "louvered-vs-fixed-pergola", "date": "2026-12-07", "img": "louvered",
+    "alt": "Louvered aluminium pergola with LED lighting over a waterfront terrace",
+    "title": "Louvered vs Fixed Pergola: Which Suits a Dubai Villa?",
+    "h1": "Louvered vs fixed:<br>which pergola <em>suits</em> you?",
+    "desc": "A plain comparison of louvered (bioclimatic) and fixed aluminium pergolas for Dubai: shade, rain, airflow, maintenance and cost, with a simple way to decide.",
+    "summary": "Adjustable blades or a simple fixed roof? A side-by-side look for Dubai weather.",
+    "body": """
+<p>Both are good products. They solve slightly different problems, and the right one depends on how you will use the space.</p>
+<h2>At a glance</h2>
+<table><thead><tr><th></th><th>Louvered</th><th>Fixed slatted</th><th>Fixed solid</th></tr></thead>
+<tbody>
+<tr><td>Adjustable shade</td><td>Yes, closed to about 135°</td><td>No</td><td>No</td></tr>
+<tr><td>Rain cover</td><td>Yes, when closed</td><td>No</td><td>Yes</td></tr>
+<tr><td>Airflow through roof</td><td>Yes, when open</td><td>Yes</td><td>No</td></tr>
+<tr><td>Winter sun</td><td>Yes</td><td>Partial</td><td>No</td></tr>
+<tr><td>Moving parts</td><td>Blades, motor</td><td>None</td><td>None</td></tr>
+<tr><td>Relative cost</td><td>Higher</td><td>Lowest</td><td>Middle</td></tr>
+</tbody></table>
+<h2>Choose louvered if…</h2>
+<ul><li>You use the space at different times of day and want to change the light</li><li>You want winter sun and summer shade from the same roof</li><li>You want rain cover without losing airflow the rest of the time</li><li>You plan to add glass or screens to make an all-season room</li></ul>
+<h2>Choose fixed if…</h2>
+<ul><li>You only need constant shade, for example over a car or a side passage</li><li>You want no moving parts and the lowest maintenance</li><li>Budget matters more than flexibility</li></ul>
+<h2>A middle path</h2>
+<p>Some villas use both: a louvered roof over the main terrace and fixed slatted roofs over the car park and side yard, in the same colour so they read as one design.</p>
+<p>See <a href="/pergolas/louvered-pergola-dubai/">louvered pergolas</a> and <a href="/pergolas/aluminium-pergola-dubai/">fixed aluminium pergolas</a>, or <a href="/contact/">ask us</a> to quote both.</p>
+""",
+  },
+  {
+    "slug": "pergola-approval-noc-dubai", "date": "2026-12-07", "img": "villa_sky",
+    "alt": "Modern white villa in Dubai under a clear sky",
+    "title": "Pergola Approval in Dubai: Do You Need a NOC?",
+    "h1": "Pergola approval in Dubai:<br>do you need a <em>NOC</em>?",
+    "desc": "Many Dubai communities ask for a no-objection certificate before you install a pergola. What is usually needed, who issues it and how drawings help.",
+    "summary": "What community approval usually involves, and how to avoid delays.",
+    "body": """
+<p>In many Dubai villa and townhouse communities you cannot simply put up a pergola. The community or master developer wants to see what you are building first, and issues a no-objection certificate (NOC) or similar approval. Rules differ between communities and change over time, so always check the current requirements with your community management.</p>
+<h2>What is usually asked for</h2>
+<ul><li>A drawing showing the pergola's position on the plot and its distance from boundaries</li><li>Elevations showing height and how it relates to the villa</li><li>Material and colour details</li><li>Sometimes a contractor trade licence and a fee</li></ul>
+<h2>Who issues it</h2>
+<p>Usually the master developer or the community management company. For apartments and podium terraces it is often the building management or landlord. Commercial premises may also need mall, landlord or authority approval.</p>
+<h2>How we help</h2>
+<p>We prepare the drawings for your submission as part of our process, so the design you approve with us is the design you submit. If the community asks for changes, we revise the drawings.</p>
+<h2>Before you start</h2>
+<ol><li>Ask your community management for their current guidelines.</li><li>Book a site visit so we can design within those rules.</li><li>Submit the drawings, then schedule fabrication once approval comes through.</li></ol>
+<div class="note">This guide is general information, not legal advice. Requirements vary by community.</div>
+""",
+  },
+  {
+    "slug": "pergola-maintenance-dubai", "date": "2026-12-07", "img": "motorized",
+    "alt": "Motorised louvered aluminium pergola over a villa patio",
+    "title": "Pergola Maintenance in Dubai Heat, Dust and Humidity",
+    "h1": "Looking after a pergola<br>in Dubai <em>heat</em> and dust",
+    "desc": "Simple maintenance for aluminium and louvered pergolas in Dubai: cleaning blades and gutters, checking motors and seals, and when to call for a service.",
+    "summary": "A short routine that keeps blades, gutters and motors working.",
+    "body": """
+<p>Aluminium pergolas need far less care than timber, but sand, humidity and the odd heavy shower still take their toll if nothing is done. A short routine keeps everything working.</p>
+<h2>Every few weeks</h2>
+<ul><li>Rinse the blades or roof with water, especially after dusty or windy days</li><li>Open louvered blades fully and rinse along the drainage channels</li><li>Wipe the posts and beams with a soft cloth and mild soapy water</li></ul>
+<h2>Before the winter rains</h2>
+<ul><li>Check gutters and downpipes are clear of sand and leaves</li><li>Run the roof through a full open and close cycle and listen for strain</li><li>Test the rain sensor if you have one</li></ul>
+<h2>Avoid</h2>
+<ul><li>Abrasive pads and solvent cleaners, which damage powder coating</li><li>Pressure washers aimed directly at seals and motor housings</li></ul>
+<h2>When to call for a service</h2>
+<p>If blades stop moving together, the motor sounds strained, water drips where it did not before, or LED strips fail, it is time for a check. We service louvre motors, seals, gutters and lighting, and recoat or replace damaged parts, including on pergolas installed by other companies. <a href="/contact/">Contact us</a>.</p>
+""",
+  },
+  {
+    "slug": "pergola-ideas-dubai-villas", "date": "2026-12-07", "img": "patio_pool",
+    "alt": "Covered patio with seating and pool view",
+    "title": "Pergola Ideas for Dubai Villas: Pool, Garden, Roof and Driveway",
+    "h1": "Pergola ideas for<br>Dubai <em>villas</em>",
+    "desc": "Practical pergola ideas for Dubai villas: pool-side lounges, outdoor kitchens, roof terraces, glass winter rooms and car parking, with what each needs.",
+    "summary": "Five ways villa owners use pergolas, and what each layout needs.",
+    "body": """
+<h2>1. The pool-side lounge</h2>
+<p>A freestanding louvered pergola beside the pool gives shade for daybeds at noon and opens for evening swims. Add a wind sensor if the garden is exposed, and LED strips for night.</p>
+<h2>2. The outdoor kitchen</h2>
+<p>Barbecues and outdoor kitchens need shade, airflow and somewhere for smoke to go. A louvered roof can be opened above the grill and closed over the dining table.</p>
+<h2>3. The roof terrace</h2>
+<p>Roofs get the most sun and the most wind. Fixing points and anchors matter more than anywhere else. A fixed slatted or louvered roof with zip screens on the windward side works well.</p>
+<h2>4. The winter room</h2>
+<p>Put sliding or guillotine glass between the posts of a louvered or glass roof pergola, add infrared heaters, and the terrace becomes a room you use from November to March.</p>
+<h2>5. The driveway</h2>
+<p>A <a href="/pergolas/car-parking-pergola-dubai/">car parking pergola</a> in the same colour as the terrace pergola keeps cars cool and makes the front of the villa look finished.</p>
+<p>Want help picking? <a href="/contact/">Book a free site visit</a>.</p>
+""",
+  },
+]

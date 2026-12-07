@@ -1,0 +1,15 @@
+{
+ "name": "Eco Pergola",
+ "short_name": "Eco Pergola",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#f4f0e8",
+ "theme_color": "#12171a",
+ "icons": [
+  {
+   "src": "/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
