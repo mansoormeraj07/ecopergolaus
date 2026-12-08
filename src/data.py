@@ -511,6 +511,50 @@ AREAS = [
 # ---------------------------------------------------------------------------
 GUIDES = [
   {
+    "slug": "bioclimatic-pergola-dubai", "date": "2026-12-08", "img": "louvered",
+    "alt": "Bioclimatic louvered aluminium pergola with LED lighting over a terrace in Dubai",
+    "title": "Bioclimatic Pergola in Dubai: What It Is and How It Works",
+    "h1": "Bioclimatic pergolas:<br>how they <em>work</em> in Dubai",
+    "desc": "What a bioclimatic pergola is, how the rotating aluminium blades control sun, air and rain, and what to check before you buy one for a Dubai villa or restaurant.",
+    "summary": "Rotating blades, hidden gutters and sensors: how a bioclimatic roof manages Dubai sun, heat and the odd downpour.",
+    "body": """
+<p>"Bioclimatic pergola" sounds like marketing, but it describes something simple: a pergola whose roof is made of aluminium blades that rotate, so you can adjust it to the climate at that moment. In Dubai that means a different setting at 7 am in January, 1 pm in July and 9 pm on a breezy evening in March.</p>
+<h2 id="how">How the roof works</h2>
+<p>The roof is a row of extruded aluminium blades held between two beams. A pivot at each end lets all the blades turn together, from fully closed to about 135 degrees. When closed, the blades overlap and act like a solid roof. As they open, they let in filtered light and let warm air escape upward.</p>
+<p>Each blade has a channel along its edge. When it rains and the roof is closed, water runs along those channels into gutters hidden inside the beams, then down through the posts. You see no external downpipes.</p>
+<h2 id="dubai">Why it suits Dubai</h2>
+<ul>
+<li><strong>Summer midday:</strong> close the roof for full shade over the terrace.</li>
+<li><strong>Summer evening:</strong> open the blades part way so the heat trapped under the roof rises out and the breeze gets through.</li>
+<li><strong>Winter:</strong> open fully and turn the blades to let the low sun warm the terrace.</li>
+<li><strong>Rain or a dust storm:</strong> close the roof; a rain sensor can do it automatically.</li>
+</ul>
+<p>A fixed roof can only give you one of those. That flexibility is the whole point of a bioclimatic roof.</p>
+<h2 id="parts">What a good system includes</h2>
+<ul>
+<li>Extruded aluminium blades and beams, with stainless steel fixings</li>
+<li>Concealed gutters and downpipes inside the frame</li>
+<li>A motor per module, with remote, wall switch or app control</li>
+<li>Optional rain and wind sensors</li>
+<li>Powder coating chosen for UV resistance, in a RAL colour or wood effect</li>
+<li>Posts and anchors sized for the wind at your site</li>
+</ul>
+<h2 id="extras">Turning it into an outdoor room</h2>
+<p>The frame is a base for extras: LED strips along the beams, infrared heaters, ceiling fans or misting for hot nights, and vertical zip screens or sliding glass on the sides. Most can be added later without changing the structure. See <a href="/pergolas/motorized-pergola-dubai/">motorised pergolas</a> for the control options.</p>
+<h2 id="check">What to check before you buy</h2>
+<ol>
+<li><strong>Who fabricates it.</strong> A contractor with its own workshop can adjust sizes and finishes to your site, and can service it later.</li>
+<li><strong>Drainage.</strong> Ask where the water goes when the roof is closed, and how the gutters are cleaned.</li>
+<li><strong>Wind design.</strong> On rooftops and open plots, ask how the posts and anchors were sized.</li>
+<li><strong>Approval drawings.</strong> Most Dubai communities want drawings before you build. See our <a href="/guides/pergola-approval-noc-dubai/">approval guide</a>.</li>
+<li><strong>An itemised quote.</strong> Motors, sensors, lighting and screens should be listed separately so you can compare.</li>
+</ol>
+<h2 id="vs">Bioclimatic vs other roofs</h2>
+<p>If you only need constant shade, a <a href="/pergolas/aluminium-pergola-dubai/">fixed aluminium pergola</a> costs less and has no moving parts. If daylight matters most, a <a href="/pergolas/glass-roof-pergola-dubai/">glass roof</a> may suit you better. For most villa terraces used all year, the bioclimatic roof is the most flexible choice. Our <a href="/guides/louvered-vs-fixed-pergola/">louvered vs fixed comparison</a> sets out the differences.</p>
+<p>Want to see what would work on your terrace? <a href="/contact/">Book a free site visit</a> and we will measure, advise and send a written quote with a drawing.</p>
+""",
+  },
+  {
     "slug": "pergola-cost-dubai", "date": "2026-12-07", "img": "pergola",
     "alt": "Grey louvered aluminium pergola over a villa patio in Dubai",
     "title": "What Affects the Cost of a Pergola in Dubai?",

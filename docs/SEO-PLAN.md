@@ -40,7 +40,7 @@ business; duplicated text means Google picks one and ignores the others.
 | Google Business Profile | Keep the existing Eco Pergola listing; add photos monthly; posts linking to new guides | Mansoor |
 | Apple Business Connect | Claim the business so it shows in Apple Maps | Mansoor |
 | ecopergola.ae + ecosmartline.com | Footer link to ecopergola.us | Mansoor / web developer |
-| UAE directories | Yellow Pages UAE, ConnectUAE, Houzz, ServiceMarket, Dubizzle services: same name, address, phone | Mansoor |
+| UAE directories | Yellow Pages UAE (has a busy 'pergola' category), ConnectUAE, Houzz, ServiceMarket, Dubizzle services: same name, address, phone | Mansoor |
 | Instagram / Facebook / LinkedIn / Pinterest | Share each new guide and real project photos, link to the page | Mansoor |
 
 Never: bought backlinks, link farms, fake reviews, keyword stuffing, copied competitor text.
@@ -68,7 +68,7 @@ Each run appends a line to `docs/SEO-LOG.md`.
 
 | # | Target date | Topic | Main keyword |
 |---|---|---|---|
-| 1 | 2026-12-21 | Bioclimatic pergola: what it is and how it works | bioclimatic pergola dubai |
+| 1 | 2026-12-08 ✅ | Bioclimatic pergola: what it is and how it works | bioclimatic pergola dubai |
 | 2 | 2027-01-04 | Zip screens for pergolas: shade, privacy and insects | pergola zip screens dubai |
 | 3 | 2027-01-18 | Glass room vs pergola with glass sides | glass room dubai |
 | 4 | 2027-02-01 | Roof terrace pergolas: wind, fixings and approvals | rooftop pergola dubai |
@@ -80,6 +80,8 @@ Each run appends a line to `docs/SEO-LOG.md`.
 | 10 | 2027-04-26 | Summer-proofing a terrace: misting, fans and shade | outdoor cooling dubai |
 | 11 | 2027-05-10 | Pergola repair: signs your louvre motor or seals need service | pergola repair dubai |
 | 12 | 2027-05-24 | Pergola ideas for townhouses with small gardens | townhouse pergola |
+
+Topics competitors cover that we should add (from 2026-12-08 check): pergola design trends 2027, retractable roof vs louvered roof comparison, pergola for small balconies.
 
 New area pages to add over time (with real local notes): Al Barsha, Tilal Al Ghaf, Mudon,
 Al Furjan, The Springs & Meadows, Jumeirah Village, Business Bay, Abu Dhabi, Sharjah.
