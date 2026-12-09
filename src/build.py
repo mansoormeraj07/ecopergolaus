@@ -98,9 +98,9 @@ def footer():
 <p>%s, Dubai, UAE<br>P.O. Box %s<br>%s</p>
 <p><a href="tel:%s">%s</a> (call &amp; WhatsApp)<br><a href="mailto:%s">%s</a></p>
 </div>
-<div><h4>Pergolas</h4><ul>%s</ul></div>
-<div><h4>Services</h4><ul>%s<li><a href="/services/">All services</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="/about/">About</a></li><li><a href="/projects/">Projects</a></li><li><a href="/areas/">Areas we serve</a></li><li><a href="/guides/">Guides</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy</a></li></ul></div>
+<div><h2>Pergolas</h2><ul>%s</ul></div>
+<div><h2>Services</h2><ul>%s<li><a href="/services/">All services</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/projects/">Projects</a></li><li><a href="/areas/">Areas we serve</a></li><li><a href="/guides/">Guides</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy</a></li></ul></div>
 </div>
 <div class="f-big" aria-hidden="true">Eco Pergola</div>
 <div class="f-bottom"><span>&copy; <span data-year>%s</span> %s. All rights reserved.</span><span>Also: %s</span><span>Developed by <a href="https://heptix.ae/" target="_blank" rel="noopener">Heptix Technologies</a> &middot; <a href="tel:+971589021050">+971 58 902 1050</a></span></div>
@@ -352,7 +352,7 @@ def build_home():
            phone=SITE["phone_display"], cards=cards, process=process_html(), proj=proj, lifestyle=img("patio_pool"),
            marquee=marquee(), faq=faq_html(GENERAL_FAQ, "Common questions"), cta=cta())
     page("/", "Pergolas Dubai | Louvered & Aluminium Pergolas | Eco Pergola",
-         "Louvered, motorised, glass-roof and fixed aluminium pergolas in Dubai. Fabricated in our Al Quoz workshop, installed by our own crew. Free site visit. Call or WhatsApp +971 55 339 9107.",
+         "Louvered, motorised, glass-roof and fixed aluminium pergolas in Dubai, made in Al Quoz and fitted by our own crew. Free site visit: +971 55 339 9107.",
          body, schema=[faq_schema(GENERAL_FAQ), {"@context": "https://schema.org", "@type": "WebSite", "name": "Eco Pergola", "url": BASE + "/"}],
          prio="1.0")
 
@@ -397,7 +397,7 @@ def build_areas():
 <section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Communities</span><h2 data-lines>Where we <em>work</em></h2></div>
 <p class="lead" data-reveal>Each community has its own plot sizes, exposure and approval process. Pick yours for notes on what usually works there.</p></div>
 <div class="area-grid">%s</div><p class="mt-l muted">We also regularly work in %s, and across the wider UAE on request.</p></div></section>%s""" % (grid, others, cta())
-    page("/areas/", "Pergola Installation Across Dubai | Areas We Serve | Eco Pergola",
+    page("/areas/", "Areas We Serve in Dubai | Pergola Installation | Eco Pergola",
          "Pergola, aluminium and glass installation across Dubai: Palm Jumeirah, Dubai Hills, Arabian Ranches, Emirates Hills, Jumeirah, Dubai Marina and more.", body,
          schema=[crumbs_schema(trail)], prio="0.8")
     for a in AREAS:
@@ -420,8 +420,8 @@ def build_areas():
             pcards, cta())
         svc = {"@context": "https://schema.org", "@type": "Service", "name": "Pergola installation in %s" % a["name"], "serviceType": "Pergola installation",
                "provider": {"@id": BASE + "/#business"}, "areaServed": {"@type": "Place", "name": "%s, Dubai" % a["name"]}, "url": BASE + path}
-        page(path, "Pergolas %s | Louvered & Aluminium Pergola Installation" % a["name"],
-             "Pergola installation in %s, Dubai. Louvered, motorised and fixed aluminium pergolas made in Al Quoz, with drawings for community approval. Free site visit." % a["name"],
+        page(path, ("Pergolas %s | Louvered & Aluminium Pergolas" if len(a["name"]) <= 16 else "Pergolas %s | Louvered & Aluminium") % a["name"],
+             "Pergola installation in %s, Dubai: louvered, motorised and fixed aluminium pergolas made in Al Quoz, with approval drawings. Free site visit." % a["name"],
              body, schema=[svc, crumbs_schema(t), faq_schema(faqs)], image=img(a["img"]), prio="0.7")
 
 def build_guides():
@@ -429,8 +429,8 @@ def build_guides():
     gl = "".join('<a class="gcard" href="/guides/%s/" data-reveal><div class="reveal-img"><img src="%s" alt="%s" loading="lazy" width="900" height="600"></div><time datetime="%s">%s</time><h3>%s</h3><p>%s</p></a>' % (
         g["slug"], img(g["img"]), esc(g["alt"]), g["date"], datetime.date.fromisoformat(g["date"]).strftime("%d %b %Y"), esc(g["title"]), esc(g["summary"])) for g in sorted(GUIDES, key=lambda x: x["date"], reverse=True))
     body = phero(trail, "Pergola <em>guides</em>", "Plain advice on choosing, approving and looking after a pergola in Dubai.", "villa_glass", "", "Guides") + \
-        '<section class="sec"><div class="wrap"><div class="glist">%s</div></div></section>%s' % (gl, cta())
-    page("/guides/", "Pergola Guides for Dubai | Cost, Approval, Maintenance | Eco Pergola",
+        '<section class="sec"><div class="wrap"><h2 class="sr-only">All guides</h2><div class="glist">%s</div></div></section>%s' % (gl, cta())
+    page("/guides/", "Pergola Guides Dubai | Cost, Approval & Care | Eco Pergola",
          "Guides to buying a pergola in Dubai: what affects cost, louvered vs fixed, community approval (NOC), maintenance and ideas for villas.", body, schema=[crumbs_schema(trail)], prio="0.7")
     for g in GUIDES:
         path = "/guides/%s/" % g["slug"]
@@ -455,7 +455,7 @@ def build_guides():
         art = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"], "image": img(g["img"]),
                "datePublished": g["date"], "dateModified": g.get("updated", g["date"]), "author": {"@type": "Organization", "name": "Eco Pergola", "url": BASE + "/"},
                "publisher": {"@id": BASE + "/#business"}, "mainEntityOfPage": BASE + path}
-        page(path, g["title"] + " | Eco Pergola", g["desc"], body, schema=[art, crumbs_schema(t)], image=img(g["img"]), prio="0.6", og_type="article")
+        page(path, g["title"] + " | Eco Pergola" if len(g["title"]) <= 46 else g["title"], g["desc"], body, schema=[art, crumbs_schema(t)], image=img(g["img"]), prio="0.6", og_type="article")
 
 def build_projects():
     trail = [("Home", "/"), ("Projects", "/projects/")]
@@ -464,13 +464,13 @@ def build_projects():
     body = phero(trail, "Selected <em>projects</em>", "Pergolas, curtain walls, doors and windows, handrails and metal works delivered by our team for villas, residential buildings, restaurants and public spaces.", "facade_banner", "", "Our work") + """
 <section class="sec"><div class="wrap"><div class="pgrid">%s</div>
 <p class="mt-l muted">Developers, contractors and consultants we have worked with include Emaar, Dubai Hills Estate, Samana Developers, MAG, Gargash, Dutco Construction, WSP, Khatib &amp; Alami and York Engineering Consultants. More projects are shown on <a href="https://ecopergola.ae/projects" rel="noopener">ecopergola.ae</a>.</p></div></section>%s""" % (proj, cta())
-    page("/projects/", "Projects | Pergolas, Curtain Walls & Glass Works in Dubai | Eco Pergola",
+    page("/projects/", "Projects | Pergolas & Glass Works in Dubai | Eco Pergola",
          "Selected pergola, curtain wall, door and window, handrail and metal works projects by Eco Pergola in Dubai Hills, Sharjah and across the UAE.", body, schema=[crumbs_schema(trail)], prio="0.7")
 
 def build_about():
     trail = [("Home", "/"), ("About", "/about/")]
     body = phero(trail, "A Dubai workshop<br>that <em>builds</em> what it draws", "Eco Pergola Technical Services LLC designs, fabricates and installs pergolas, aluminium and glass works from Al Quoz Industrial Area 3.", "villa_glass", "", "About us") + """
-<section class="sec"><div class="wrap split-2"><div><span class="eyebrow">Who we are</span><p class="statement">More than ten years in UAE construction, more than a hundred clients, and one simple rule: the team that measures your site is the team that builds for it.</p></div>
+<section class="sec"><div class="wrap split-2"><div><h2 class="eyebrow">Who we are</h2><p class="statement">More than ten years in UAE construction, more than a hundred clients, and one simple rule: the team that measures your site is the team that builds for it.</p></div>
 <div class="prose" data-reveal><p>Eco Pergola is a Dubai aluminium and glass contractor. Alongside pergolas we deliver curtain walls, aluminium doors and windows, architectural metal works, skylights and domes, cladding, handrails, glass partitions, louvers and shower enclosures: ten specialist services under one roof.</p>
 <p>Our workshop and showroom are in Al Quoz Industrial Area 3, where profiles are cut, assembled and finished before they go to site. Our in-house crew installs them, following ISO 45001 safety procedures, and every facade job is checked for water and air tightness before handover.</p>
 <h3>Certifications</h3><ul><li>ISO 9001:2015 (quality management)</li><li>ISO 14001:2015 (environmental management)</li><li>ISO 45001:2018 (occupational health and safety)</li></ul><p class="muted">Certified by QAI Certification Services.</p>
@@ -479,8 +479,8 @@ def build_about():
 %s
 <section class="sec sec--tight"><div class="wrap"><div class="trust" data-reveal><div><b data-count="10" data-suffix="+">10+</b><span>years in UAE construction</span></div><div><b data-count="100" data-suffix="+">100+</b><span>clients served</span></div><div><b data-count="10">10</b><span>specialist services</span></div><div><b data-count="3">3</b><span>ISO certifications</span></div></div></div></section>
 %s""" % (process_html(), cta())
-    page("/about/", "About Eco Pergola | Aluminium & Glass Contractor in Al Quoz, Dubai",
-         "Eco Pergola Technical Services LLC: 10+ years in UAE construction, own workshop in Al Quoz, ISO 9001, 14001 and 45001 certified. Pergolas, aluminium and glass works.", body,
+    page("/about/", "About Eco Pergola | Aluminium & Glass Contractor, Dubai",
+         "Eco Pergola Technical Services LLC: 10+ years in UAE construction, own workshop in Al Quoz, ISO 9001, 14001 and 45001 certified. Pergolas, aluminium and glass.", body,
          schema=[crumbs_schema(trail)], prio="0.6")
 
 def contact_form(compact=False):
@@ -516,7 +516,7 @@ def build_contact():
 </div></section>""" % (crumbs_html(trail), SITE["phone"], SITE["phone_display"], SITE["email"], SITE["email"], SITE["street"], SITE["pobox"], SITE["hours"],
                          SITE["wa"], "Hello%20Eco%20Pergola%2C%20I%27d%20like%20a%20quote%20for%20a%20pergola.", SVG["wa"], contact_form())
     cp = {"@context": "https://schema.org", "@type": "ContactPage", "url": BASE + "/contact/", "about": {"@id": BASE + "/#business"}}
-    page("/contact/", "Contact Eco Pergola | Free Site Visit in Dubai | +971 55 339 9107",
+    page("/contact/", "Contact Eco Pergola | Free Site Visit | +971 55 339 9107",
          "Book a free pergola site visit in Dubai. Call or WhatsApp +971 55 339 9107, email info@ecopergola.ae, or visit our workshop in Al Quoz Industrial Area 3.", body,
          schema=[cp, crumbs_schema(trail)], light=True, prio="0.8")
 
@@ -531,7 +531,7 @@ def build_misc():
 <h2>Cookies and analytics</h2><p>The site may use privacy-respecting analytics to understand which pages are useful. Embedded Google Maps and fonts are loaded from Google.</p>
 <h2>Your choices</h2><p>To see, correct or delete the details you sent us, email <a href="mailto:%s">%s</a>.</p>
 <p class="muted">Last updated 7 December 2026.</p></div></section>""" % (SITE["legal"], SITE["street"], SITE["email"], SITE["email"])
-    page("/privacy-policy/", "Privacy Policy | Eco Pergola", "How Eco Pergola handles the details you send through this website.", body, light=True, prio="0.2")
+    page("/privacy-policy/", "Privacy Policy | Eco Pergola", "How Eco Pergola Technical Services LLC handles the details you send through this website.", body, light=True, prio="0.2")
     body = """<section class="sec" style="padding-top:160px;min-height:70vh"><div class="wrap"><span class="eyebrow">404</span><h1>This page has <em>moved</em> or never existed</h1>
 <p class="lead">Try the <a href="/pergolas/">pergolas</a>, <a href="/services/">services</a> or <a href="/contact/">contact</a> pages, or go <a href="/">home</a>.</p></div></section>"""
     page("/404.html", "Page not found | Eco Pergola", "Page not found.", body, light=True, noindex=True)
@@ -561,8 +561,8 @@ def main():
     build_home()
     build_hub("pergolas", "Pergolas", PERGOLAS, "Aluminium pergolas,<br>made in <em>Dubai</em>",
               "Louvered, motorised, glass roof, fixed, car parking and commercial pergolas. Designed for UAE heat, wind and sand, fabricated in Al Quoz and installed by our own crew.",
-              "pergola", "Pergolas Dubai | Louvered, Motorised, Glass & Fixed | Eco Pergola",
-              "Every type of aluminium pergola for Dubai villas, roofs, driveways and restaurants: louvered, motorised, glass roof, fixed and car parking. Free site visit and quote.",
+              "pergola", "Pergolas Dubai | Louvered, Motorised, Glass & Fixed",
+              "Every type of aluminium pergola for Dubai villas, roofs, driveways and restaurants: louvered, motorised, glass roof, fixed and carport. Free site visit.",
               "Not sure which one? Most villa terraces suit a louvered roof; car parks and side yards suit a fixed one. We will advise at the site visit.")
     build_hub("services", "Services", SERVICES, "Aluminium and<br>glass <em>works</em>",
               "Beyond pergolas, our Al Quoz workshop delivers curtain walls, doors and windows, handrails, skylights, partitions, louvers, cladding, metal works and shower enclosures.",
