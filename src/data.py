@@ -106,7 +106,7 @@ PERGOLAS = [
     "slug": "louvered-pergola-dubai",
     "short": "Louvered pergolas",
     "title": "Louvered Pergola Dubai | Bioclimatic Aluminium Pergolas",
-    "desc": "Bioclimatic louvered aluminium pergolas made in Al Quoz and installed across Dubai. Blades rotate up to about 135°, hidden gutters, rain sensors. Free site visit.",
+    "desc": "Bioclimatic louvered aluminium pergolas made in Al Quoz and installed across Dubai. Blades rotate to about 135°, hidden gutters, rain sensors. Free site visit.",
     "h1": "Louvered pergolas<br>that follow the <em>sun</em>",
     "lead": "A roof of aluminium blades that you turn open for air and winter sun, or close for full shade and shelter from light rain. Made in our Al Quoz workshop and fitted by our own crew.",
     "img": "louvered", "alt": "Louvered aluminium pergola with LED lighting over a waterfront terrace in Dubai",
@@ -148,7 +148,7 @@ PERGOLAS = [
     "slug": "motorized-pergola-dubai",
     "short": "Motorised pergolas",
     "title": "Motorized Pergola Dubai | Remote & App Controlled Louvres",
-    "desc": "Motorised louvered pergolas in Dubai with remote, wall switch or app control, rain and wind sensors, LED lighting and zip screens. Made and installed by our own team.",
+    "desc": "Motorised louvered pergolas in Dubai with remote, wall switch or app control, rain and wind sensors, LED lighting and zip screens. Made and fitted by our team.",
     "h1": "Motorised pergolas,<br>one <em>tap</em> from shade",
     "lead": "Open the roof for a breeze, close it when the sun climbs or a shower rolls in. A quiet motor turns every blade together, from a remote, a wall switch or your phone.",
     "img": "motorized", "alt": "Motorised louvered aluminium pergola over a villa patio",
@@ -181,7 +181,7 @@ PERGOLAS = [
     "slug": "aluminium-pergola-dubai",
     "short": "Fixed-roof aluminium pergolas",
     "title": "Aluminium Pergola Dubai | Fixed Roof & Slatted Pergolas",
-    "desc": "Fixed-roof and slatted aluminium pergolas for Dubai villas, gardens and roof terraces. Powder-coated or wood-effect, no rot, no repainting. Free site visit and quote.",
+    "desc": "Fixed-roof and slatted aluminium pergolas for Dubai villas, gardens and roof terraces. Powder-coated or wood-effect, no rot, no repainting. Free site visit.",
     "h1": "Fixed aluminium pergolas,<br><em>simple</em> and lasting",
     "lead": "Slatted or solid aluminium roofs with no moving parts. A sensible choice when you want reliable shade over a garden seat, side yard or roof terrace for the long run.",
     "img": "fixed", "alt": "Grey aluminium pergola over a villa garden seating area",
@@ -213,7 +213,7 @@ PERGOLAS = [
     "slug": "glass-roof-pergola-dubai",
     "short": "Glass roof pergolas",
     "title": "Glass Roof Pergola Dubai | Laminated & Tinted Glass Canopies",
-    "desc": "Glass roof pergolas in Dubai: laminated or tinted glass on slim aluminium frames. Keep the light and the sky, keep out dust and rain. Free site visit and written quote.",
+    "desc": "Glass roof pergolas in Dubai: laminated or tinted glass on slim aluminium frames. Keep the light, keep out dust and rain. Free site visit and written quote.",
     "h1": "Glass roof pergolas,<br>light <em>without</em> the dust",
     "lead": "Laminated or tinted glass on a slim aluminium frame. You keep the daylight and the view of the sky, and the space below stays clear of rain and blown sand.",
     "img": "glassroof", "alt": "Glass roof with an aluminium grid frame letting daylight in",
@@ -244,7 +244,7 @@ PERGOLAS = [
     "slug": "car-parking-pergola-dubai",
     "short": "Car parking pergolas",
     "title": "Car Parking Pergola Dubai | Aluminium Carport Shades",
-    "desc": "Aluminium car parking pergolas and carport shades for Dubai villas and buildings. Slatted or solid roofs sized for wind, powder coated in any colour. Free site visit.",
+    "desc": "Aluminium car parking pergolas and carport shades for Dubai villas and buildings. Slatted or solid roofs, any powder-coat colour. Free site visit.",
     "h1": "Car parking pergolas<br>that <em>match</em> the house",
     "lead": "A cleaner, longer-lasting alternative to fabric car shades. Aluminium slatted or solid roofs, sized for wind and finished to match your villa.",
     "img": "carpark", "alt": "Aluminium canopy at a building entrance in Dubai",
@@ -272,8 +272,8 @@ PERGOLAS = [
   {
     "slug": "commercial-pergola-dubai",
     "short": "Restaurant & commercial pergolas",
-    "title": "Commercial & Restaurant Pergola Dubai | Outdoor Seating Covers",
-    "desc": "Louvered and fixed aluminium pergolas for Dubai restaurants, cafes, hotels and offices. Extend outdoor seating through the year with lighting, heaters, fans and screens.",
+    "title": "Restaurant & Commercial Pergola Dubai | Outdoor Seating",
+    "desc": "Louvered and fixed aluminium pergolas for Dubai restaurants, cafes, hotels and offices. Extend seating all year with lighting, heaters, fans and screens.",
     "h1": "Pergolas for restaurants,<br>cafes and <em>terraces</em>",
     "lead": "Outdoor covers that let you seat guests for more of the year. Louvered or fixed aluminium roofs with lighting, heaters, fans and side screens, built by a team that also fabricates in Dubai.",
     "img": "commercial", "alt": "Outdoor terrace seating with glass balustrade overlooking the Dubai skyline",
@@ -309,8 +309,8 @@ PERGOLAS = [
 SERVICES = [
   {
     "slug": "aluminium-doors-windows-dubai", "short": "Aluminium doors & windows",
-    "title": "Aluminium Doors and Windows Dubai | Sliding, Hinged, Casement",
-    "desc": "Made-to-measure aluminium sliding doors, hinged doors and casement or top-hung windows in Dubai, using systems such as Schüco, Alumil and Gutmann. Free site visit.",
+    "title": "Aluminium Doors & Windows Dubai | Sliding, Hinged, Casement",
+    "desc": "Made-to-measure aluminium sliding doors, hinged doors and casement or top-hung windows in Dubai, using Schüco, Alumil and Gutmann systems. Free site visit.",
     "h1": "Aluminium doors<br>and <em>windows</em>",
     "lead": "Made-to-measure sliding systems, hinged doors and casement or top-hung windows for villas and buildings, fabricated in Al Quoz and installed by our own crew.",
     "img": "doors", "alt": "Aluminium glass entrance door with sliding and top-hung windows",
@@ -331,7 +331,7 @@ SERVICES = [
   {
     "slug": "curtain-walls-dubai", "short": "Curtain walls",
     "title": "Curtain Wall Dubai | Aluminium & Glass Facades",
-    "desc": "Aluminium and glass curtain walls for Dubai offices, showrooms and residential buildings. Stick and unitised systems, solar-control glass, shop drawings to installation.",
+    "desc": "Aluminium and glass curtain walls for Dubai offices, showrooms and residential buildings. Stick and unitised systems with solar-control glass.",
     "h1": "Aluminium and glass<br><em>curtain</em> walls",
     "lead": "Stick and unitised curtain wall systems for offices, showrooms, villas and residential buildings, from shop drawings to fabrication and installation.",
     "img": "curtain", "alt": "Glass curtain wall building facing the Dubai skyline at sunset",
@@ -370,7 +370,7 @@ SERVICES = [
   {
     "slug": "skylights-dubai", "short": "Skylights & domes",
     "title": "Skylights Dubai | Glass Skylights, Domes & Walk-on Glass",
-    "desc": "Glass skylights and domes with aluminium framing for Dubai villas, lobbies and atriums. Fixed, walk-on and atrium skylights fabricated and installed by our team.",
+    "desc": "Glass skylights and domes with aluminium framing for Dubai villas, lobbies and atriums. Fixed, walk-on and atrium skylights, made and fitted by our team.",
     "h1": "Skylights and<br>glass <em>domes</em>",
     "lead": "Aluminium-framed glass skylights that bring daylight into stairwells, lobbies, atriums and the middle of deep villa plans.",
     "img": "skylight", "alt": "Rectangular glass skylight with an aluminium grid frame",
@@ -436,7 +436,7 @@ SERVICES = [
   },
   {
     "slug": "architectural-metal-works-dubai", "short": "Architectural metal works",
-    "title": "Architectural Metal Works Dubai | Screens, Canopies, Fabrication",
+    "title": "Architectural Metal Works Dubai | Screens & Canopies",
     "desc": "Perforated screens, canopies and custom steel and aluminium fabrication in Dubai, made in our Al Quoz workshop.",
     "h1": "Architectural<br><em>metal</em> works",
     "lead": "Perforated screens, entrance canopies and custom steel and aluminium pieces, made in our own Al Quoz workshop.",
@@ -513,9 +513,9 @@ GUIDES = [
   {
     "slug": "bioclimatic-pergola-dubai", "date": "2026-12-08", "img": "louvered",
     "alt": "Bioclimatic louvered aluminium pergola with LED lighting over a terrace in Dubai",
-    "title": "Bioclimatic Pergola in Dubai: What It Is and How It Works",
+    "title": "Bioclimatic Pergola in Dubai: How It Works",
     "h1": "Bioclimatic pergolas:<br>how they <em>work</em> in Dubai",
-    "desc": "What a bioclimatic pergola is, how the rotating aluminium blades control sun, air and rain, and what to check before you buy one for a Dubai villa or restaurant.",
+    "desc": "What a bioclimatic pergola is, how the rotating aluminium blades control sun, air and rain, and what to check before buying one for a Dubai villa or restaurant.",
     "summary": "Rotating blades, hidden gutters and sensors: how a bioclimatic roof manages Dubai sun, heat and the odd downpour.",
     "body": """
 <p>"Bioclimatic pergola" sounds like marketing, but it describes something simple: a pergola whose roof is made of aluminium blades that rotate, so you can adjust it to the climate at that moment. In Dubai that means a different setting at 7 am in January, 1 pm in July and 9 pm on a breezy evening in March.</p>
@@ -559,7 +559,7 @@ GUIDES = [
     "alt": "Grey louvered aluminium pergola over a villa patio in Dubai",
     "title": "What Affects the Cost of a Pergola in Dubai?",
     "h1": "What affects the<br>cost of a <em>pergola</em> in Dubai?",
-    "desc": "The seven things that decide the price of a pergola in Dubai, from roof type and size to motors, finishes and community approval, and how to get an accurate quote.",
+    "desc": "The seven things that decide the price of a pergola in Dubai, from roof type and size to motors, finishes and approval, and how to get an accurate quote.",
     "summary": "Roof type, size, spans, motors, finishes and extras: what really moves the number on a pergola quote.",
     "body": """
 <p>Ask five companies for a pergola price over the phone and you will get five very different numbers. That is because a pergola is not a product off a shelf. The price comes from a handful of decisions, and once you know what they are, it is much easier to compare quotes fairly.</p>
@@ -652,7 +652,7 @@ GUIDES = [
   {
     "slug": "pergola-ideas-dubai-villas", "date": "2026-12-07", "img": "patio_pool",
     "alt": "Covered patio with seating and pool view",
-    "title": "Pergola Ideas for Dubai Villas: Pool, Garden, Roof and Driveway",
+    "title": "Pergola Ideas for Dubai Villas: Pool, Garden, Roof, Driveway",
     "h1": "Pergola ideas for<br>Dubai <em>villas</em>",
     "desc": "Practical pergola ideas for Dubai villas: pool-side lounges, outdoor kitchens, roof terraces, glass winter rooms and car parking, with what each needs.",
     "summary": "Five ways villa owners use pergolas, and what each layout needs.",
