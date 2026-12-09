@@ -671,3 +671,33 @@ GUIDES = [
 """,
   },
 ]
+
+# Contextual links to the matching page on our main UAE site, ecopergola.ae.
+# One link per page, descriptive anchor text, pointing at the closest topic.
+AE = "https://ecopergola.ae"
+AE_LINKS = {
+    # pergolas
+    "louvered-pergola-dubai": ("/services/louvered-pergola-dubai", "louvered pergola systems and recent installs on ecopergola.ae"),
+    "motorized-pergola-dubai": ("/services/motorized-pergola-dubai", "motorised pergola options on our main UAE site"),
+    "aluminium-pergola-dubai": ("/services/aluminium-pergola-dubai", "aluminium pergola designs at Eco Pergola UAE"),
+    "glass-roof-pergola-dubai": ("/services/glass-roof-pergola-dubai", "glass roof pergola projects on ecopergola.ae"),
+    "car-parking-pergola-dubai": ("/services/car-parking-pergola-dubai", "car parking pergola work in the UAE"),
+    "commercial-pergola-dubai": ("/services/commercial-pergola-dubai", "commercial pergola projects on ecopergola.ae"),
+    # services
+    "aluminium-doors-windows-dubai": ("/services/aluminium-doors-windows-dubai", "aluminium doors and windows on ecopergola.ae"),
+    "curtain-walls-dubai": ("/services/curtain-walls-dubai", "curtain wall systems on our main UAE site"),
+    "glass-handrails-dubai": ("/services/glass-handrail-dubai", "glass handrail installations on ecopergola.ae"),
+    "skylights-dubai": ("/services/skylight-dubai", "skylight projects at Eco Pergola UAE"),
+    "glass-partitions-dubai": ("/services/glass-partition-dubai", "glass partition work on ecopergola.ae"),
+    "aluminium-louvers-dubai": ("/services/louvers-dubai", "aluminium louver systems on our main UAE site"),
+    "cladding-dubai": ("/services/cladding-dubai", "cladding projects on ecopergola.ae"),
+    "architectural-metal-works-dubai": ("/services/architectural-metal-works-dubai", "architectural metal works at Eco Pergola UAE"),
+    "shower-enclosures-dubai": ("/services/shower-enclosure-dubai", "shower enclosure range on ecopergola.ae"),
+    # guides
+    "bioclimatic-pergola-dubai": ("/guides/bioclimatic-pergola-dubai", "bioclimatic pergola guide on ecopergola.ae"),
+    "pergola-cost-dubai": ("/guides/pergola-cost-dubai", "pergola cost breakdown on our main UAE site"),
+    "louvered-vs-fixed-pergola": ("/guides/louvered-vs-fixed-roof-pergola", "louvered vs fixed roof comparison on ecopergola.ae"),
+    "pergola-approval-noc-dubai": ("/guides/pergola-approval-dubai-communities", "community-by-community approval notes on ecopergola.ae"),
+    "pergola-maintenance-dubai": ("/guides/motorized-pergola-maintenance-dubai", "motorised pergola maintenance guide on ecopergola.ae"),
+    "pergola-ideas-dubai-villas": ("/guides/best-pergola-for-dubai", "guide to choosing the best pergola for Dubai on ecopergola.ae"),
+}

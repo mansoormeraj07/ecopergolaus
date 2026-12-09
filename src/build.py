@@ -7,7 +7,7 @@ No third-party packages needed. Edit content in src/data.py, then rebuild,
 commit and push; the server cron pulls public/ automatically.
 """
 import html, json, os, re, shutil, datetime
-from data import SITE, IMG, PROJECTS, PROCESS, AREAS_ALL, GENERAL_FAQ, PERGOLAS, SERVICES, AREAS, GUIDES
+from data import SITE, IMG, PROJECTS, PROCESS, AREAS_ALL, GENERAL_FAQ, PERGOLAS, SERVICES, AREAS, GUIDES, AE, AE_LINKS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
@@ -242,6 +242,12 @@ def process_html():
 <a class="btn btn--light" href="/contact/">Book the site visit %s</a></div>
 <ol class="steps"><span class="bar" aria-hidden="true"></span>%s</ol></div></section>""" % (SVG["arrow"], steps)
 
+def ae_link(slug, lead="For more detail, photos and project examples, see our"):
+    if slug not in AE_LINKS:
+        return ""
+    path, anchor = AE_LINKS[slug]
+    return '<p class="ae-ref">%s <a href="%s%s">%s</a>.</p>' % (lead, AE, path, esc(anchor))
+
 def aside_box(related_links):
     rel = "".join('<li><a href="%s">%s <span>&rarr;</span></a></li>' % (h, esc(t)) for t, h in related_links)
     return """<aside class="aside"><div class="box"><h3>Free site visit</h3><p>We measure, check fixing points and advise. Then you get a written quote with a drawing.</p>
@@ -369,10 +375,11 @@ def build_detail(item, section, section_name):
 <figure class="reveal-img" style="aspect-ratio:16/9;margin-top:0"><img src="%s" alt="%s" loading="lazy" width="1600" height="900"></figure>
 %s
 %s
+%s
 </article>%s</div></section>
 %s
 <section class="sec sec--sand"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Also consider</span><h2 data-lines>Related <em>options</em></h2></div></div><div class="rail">%s</div></div></section>
-%s""" % (img(item["img"]), esc(item["alt"]), item["body"], faq_html(item["faqs"]), aside_box(rel),
+%s""" % (img(item["img"]), esc(item["alt"]), item["body"], ae_link(item["slug"]), faq_html(item["faqs"]), aside_box(rel),
          process_html() if section == "pergolas" else "", relcards, cta())
     service = {"@context": "https://schema.org", "@type": "Service", "name": strip(item["h1"]).replace("  ", " "),
                "serviceType": item["short"], "description": item["desc"], "provider": {"@id": BASE + "/#business"},
@@ -449,9 +456,9 @@ def build_guides():
             o["slug"], img(o["img"]), esc(o["alt"]), esc(o["title"]), esc(o["summary"])) for o in others)
         aside = aside_box([("Louvered pergolas", "/pergolas/louvered-pergola-dubai/"), ("Fixed aluminium pergolas", "/pergolas/aluminium-pergola-dubai/"), ("Areas we serve", "/areas/")]).replace('<aside class="aside">', '<aside class="aside">' + toc)
         body = phero(t, g["h1"], g["summary"], g["img"], g["alt"], "Guide · " + datetime.date.fromisoformat(g["date"]).strftime("%d %b %Y")) + """
-<section class="sec"><div class="wrap layout"><article class="prose">%s<p class="muted" style="margin-top:3em">Written by the Eco Pergola team, Al Quoz, Dubai. Last updated <time datetime="%s">%s</time>.</p></article>%s</div></section>
+<section class="sec"><div class="wrap layout"><article class="prose">%s%s<p class="muted" style="margin-top:3em">Written by the Eco Pergola team, Al Quoz, Dubai. Last updated <time datetime="%s">%s</time>.</p></article>%s</div></section>
 <section class="sec sec--sand"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Keep reading</span><h2>More <em>guides</em></h2></div></div><div class="glist">%s</div></div></section>%s""" % (
-            bodyhtml, g.get("updated", g["date"]), datetime.date.fromisoformat(g.get("updated", g["date"])).strftime("%d %B %Y"), aside, more, cta())
+            bodyhtml, ae_link(g["slug"], "Related reading: the"), g.get("updated", g["date"]), datetime.date.fromisoformat(g.get("updated", g["date"])).strftime("%d %B %Y"), aside, more, cta())
         art = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"], "image": img(g["img"]),
                "datePublished": g["date"], "dateModified": g.get("updated", g["date"]), "author": {"@type": "Organization", "name": "Eco Pergola", "url": BASE + "/"},
                "publisher": {"@id": BASE + "/#business"}, "mainEntityOfPage": BASE + path}
