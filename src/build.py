@@ -264,8 +264,8 @@ def marquee():
 # ---------------------------------------------------------------- pages
 def build_home():
     cards = "".join(card("/pergolas/%s/" % p["slug"], p["img"], p["alt"], p["short"], p["card"], "%02d" % (i + 1)) for i, p in enumerate(PERGOLAS))
-    proj = "".join('<figure data-reveal><div class="reveal-img"><img src="%s" alt="%s, %s" loading="lazy" width="900" height="675"></div><figcaption><b>%s</b><span class="muted">%s · %s</span></figcaption></figure>' % (
-        u, esc(n), esc(c), esc(n), esc(c), esc(l)) for n, c, l, u in [(a, b, c2, localize(d)) for a, b, c2, d in PROJECTS[:5]])
+    proj = "".join('<figure data-reveal><a href="%s/projects/%s"><div class="reveal-img"><img src="%s" alt="%s, %s" loading="lazy" width="900" height="675"></div></a><figcaption><b>%s</b><span class="muted">%s · %s</span></figcaption></figure>' % (
+        AE, sl, localize(u), esc(n), esc(c), esc(n), esc(c), esc(l)) for sl, n, c, l, u in PROJECTS[:5])
     louvres = "<i></i>" * 12
     blades = "<i></i>" * 14
     body = """
@@ -480,11 +480,11 @@ def build_guides():
 
 def build_projects():
     trail = [("Home", "/"), ("Projects", "/projects/")]
-    proj = "".join('<figure data-reveal><div class="reveal-img"><img src="%s" alt="%s, %s, %s" loading="lazy" width="900" height="675"></div><figcaption><b>%s</b><span class="muted">%s · %s</span></figcaption></figure>' % (
-        u, esc(n), esc(c), esc(l), esc(n), esc(c), esc(l)) for n, c, l, u in [(a, b, c2, localize(d)) for a, b, c2, d in PROJECTS])
-    body = phero(trail, "Selected <em>projects</em>", "Pergolas, curtain walls, doors and windows, handrails and metal works delivered by our team for villas, residential buildings, restaurants and public spaces.", "facade_banner", "", "Our work") + """
+    proj = "".join('<figure data-reveal><a href="%s/projects/%s"><div class="reveal-img"><img src="%s" alt="%s, %s project by Eco Pergola" loading="lazy" width="900" height="675"></div></a><figcaption><b><a href="%s/projects/%s">%s</a></b><span class="muted">%s · %s</span></figcaption></figure>' % (
+        AE, sl, localize(u), esc(n), esc(c.lower()), AE, sl, esc(n), esc(c), esc(l)) for sl, n, c, l, u in PROJECTS)
+    body = phero(trail, "Selected <em>projects</em>", "All %d projects from our main website, ecopergola.ae: pergolas, curtain walls, cladding, doors and windows, handrails and metal works for villas, towers, showrooms, restaurants and public spaces." % len(PROJECTS), "facade_banner", "", "Our work") + """
 <section class="sec"><div class="wrap"><div class="pgrid">%s</div>
-<p class="mt-l muted">Developers, contractors and consultants we have worked with include Emaar, Dubai Hills Estate, Samana Developers, MAG, Gargash, Dutco Construction, WSP, Khatib &amp; Alami and York Engineering Consultants. More projects are shown on <a href="https://ecopergola.ae/projects" rel="noopener">ecopergola.ae</a>.</p></div></section>%s""" % (proj, cta())
+<p class="mt-l muted">Developers, contractors and consultants we have worked with include Emaar, Dubai Hills Estate, Samana Developers, MAG, Gargash, Dutco Construction, WSP, Khatib &amp; Alami and York Engineering Consultants. Each project links to its full page, with all photos, on our main website <a href="https://ecopergola.ae/projects">ecopergola.ae</a>.</p></div></section>%s""" % (proj, cta())
     page("/projects/", "Projects | Pergolas & Glass Works in Dubai | Eco Pergola",
          "Selected pergola, curtain wall, door and window, handrail and metal works projects by Eco Pergola in Dubai Hills, Sharjah and across the UAE.", body, schema=[crumbs_schema(trail)], prio="0.7")
 

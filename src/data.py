@@ -66,16 +66,28 @@ IMG = {
 }
 
 PROJECTS = [
-    ("Neem Lounge Restaurant & Cafe", "Pergolas", "Commercial", ECO + "projects/24/neem-lounge-restaurant-cafe-dadb4c-sm.webp"),
-    ("Jaydeep Villa", "Doors and windows", "Dubai Hills", ECO + "projects/4/jaydeep-villa-8b9302-sm.webp"),
-    ("Fairway Villa B4", "Curtain walls", "Dubai Hills", ECO + "projects/18/fairyway-villa-b4-dubai-hills-b1b350-sm.webp"),
-    ("Address Hillcrest", "Handrails", "Dubai Hills", ECO + "projects/15/address-hillcrest-dubai-hills-7753fe-sm.webp"),
-    ("Emerald Hills Villa", "Handrails", "Dubai", ECO + "projects/26/emerald-hills-villa-120691-sm.webp"),
-    ("C038 Residential Building", "Curtain walls", "Dubai", ECO + "projects/25/c038-residential-building-7130bd-sm.webp"),
-    ("Private Villa", "Architectural metal works", "Dubai", ECO + "projects/19/private-villa-b697bb-sm.webp"),
-    ("Private Villa", "Curtain walls", "Dubai", ECO + "projects/20/private-villa-438eb6-sm.webp"),
-    ("Sharjah National Park", "Handrails", "Sharjah", ECO + "projects/16/sharjah-national-park-a74e78-sm.webp"),
-    ("Art Living Center", "Handrails", "Dubai", ECO + "projects/17/art-living-center-bc37a0-sm.webp"),
+    # (slug on ecopergola.ae/projects/, name, service, place, photo path) - same list as ecopergola.ae
+    ('neem-lounge-restaurant-cafe', 'Neem Lounge Restaurant & Cafe', 'Pergolas', 'Restaurant', ECO + "projects/24/neem-lounge-restaurant-cafe-dadb4c-sm.webp"),
+    ('jayadeep-villa', 'Jaydeep Villa', 'Doors and windows', 'Dubai Hills', ECO + "projects/4/jaydeep-villa-8b9302-sm.webp"),
+    ('fairyway-villa-b4-dubai-hills', 'Fairway Villa B4', 'Curtain walls', 'Dubai Hills', ECO + "projects/18/fairyway-villa-b4-dubai-hills-b1b350-sm.webp"),
+    ('address-hillcrest-dubai-hills', 'Address Hillcrest', 'Handrails', 'Dubai Hills', ECO + "projects/15/address-hillcrest-dubai-hills-7753fe-sm.webp"),
+    ('armani-dubai-mall', 'Armani, Dubai Mall', 'Cladding works', 'Dubai Mall', ECO + "projects/14/armani-dubai-mall-558c2a-sm.webp"),
+    ('mercedes-benz-showroom', 'Mercedes-Benz Showroom', 'Cladding works', 'Showroom', ECO + "projects/13/mercedes-benz-showroom-98f2af-sm.webp"),
+    ('facade-at-voyah-motors-showroom', 'Voyah Motors Showroom Facade', 'Curtain walls', 'Showroom', ECO + "projects/12/facade-at-voyah-motors-showroom-e4dbb6-sm.webp"),
+    ('multibrand-car-showroom', 'Multibrand Car Showroom', 'Curtain walls', 'Showroom', ECO + "projects/11/multibrand-car-showroom-9e7383-sm.webp"),
+    ('samana-avenue-proposed-residential-building-2b-g-16', 'Samana Avenue Residential Building (2B+G+16)', 'Cladding works', 'Residential tower', ECO + "projects/7/samana-avenue-proposed-residential-building-2b-g-16-c19d1a-sm.webp"),
+    ('45-villas-at-muhammad-bin-rashid-al-maktoum-city-district-1', '45 Villas, MBR City District One', 'Doors and windows', 'MBR City', ECO + "projects/10/45-villas-at-muhammad-bin-rashid-al-maktoum-city-district-1-989256-sm.webp"),
+    ('504-villas-in-garden-city', '504 Villas in Garden City', 'Doors and windows', 'Garden City', ECO + "projects/8/504-villas-in-garden-city-418827-sm.webp"),
+    ('29-building-polo-residences', '29 Buildings, Polo Residences', 'Handrails', 'Polo Residences', ECO + "projects/9/29-building-polo-residences-3c54b3-sm.webp"),
+    ('polo-town-houses', 'Polo Town Houses', 'Handrails', 'Polo Residences', ECO + "projects/5/polo-town-houses-826da2-sm.webp"),
+    ('c038-residential-building', 'C038 Residential Building', 'Curtain walls', 'Residential building', ECO + "projects/25/c038-residential-building-7130bd-sm.webp"),
+    ('emerald-hills-villa', 'Emerald Hills Villa', 'Handrails', 'Villa', ECO + "projects/26/emerald-hills-villa-120691-sm.webp"),
+    ('private-villa', 'Private Villa', 'Architectural metal works', 'Villa', ECO + "projects/19/private-villa-b697bb-sm.webp"),
+    ('private-villa-2', 'Private Villa 2', 'Curtain walls', 'Villa', ECO + "projects/20/private-villa-438eb6-sm.webp"),
+    ('private-villa-3', 'Private Villa 3', 'Doors and windows', 'Villa', ECO + "projects/21/private-villa-4575d3-sm.webp"),
+    ('private-villa-4', 'Private Villa 4', 'Curtain walls', 'Villa', ECO + "projects/23/private-villa-32fbc7-sm.webp"),
+    ('sharjah-national-park', 'Sharjah National Park', 'Handrails', 'Sharjah', ECO + "projects/16/sharjah-national-park-a74e78-sm.webp"),
+    ('art-living-center', 'Art Living Center', 'Handrails', 'Commercial', ECO + "projects/17/art-living-center-bc37a0-sm.webp"),
 ]
 
 PROCESS = [

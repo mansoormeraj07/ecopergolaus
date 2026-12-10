@@ -393,3 +393,4 @@ h2.eyebrow{font-family:var(--ff-text);font-size:12px;line-height:inherit;letter-
 .mainsite{background:var(--sand);color:var(--ink);padding:22px 0;border-top:1px solid var(--line)}
 .mainsite p{margin:0;font-size:16px;line-height:1.6}
 .mainsite a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.pgrid figure>a{display:block}.pgrid figcaption a{color:inherit}
