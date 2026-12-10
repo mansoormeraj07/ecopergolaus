@@ -161,9 +161,7 @@ def page(path, title, desc, body, schema=None, image=None, light=False, noindex=
 <title>%(title)s</title>
 <meta name="description" content="%(desc)s">
 <meta name="robots" content="%(robots)s">
-<link rel="canonical" href="%(url)s">
-<link rel="alternate" hreflang="en-ae" href="%(url)s">
-<link rel="alternate" hreflang="x-default" href="%(url)s">
+%(canon)s
 <meta name="geo.region" content="AE-DU"><meta name="geo.placename" content="Dubai">
 <meta property="og:type" content="%(ogt)s"><meta property="og:site_name" content="Eco Pergola">
 <meta property="og:title" content="%(title)s"><meta property="og:description" content="%(desc)s">
@@ -191,7 +189,7 @@ def page(path, title, desc, body, schema=None, image=None, light=False, noindex=
 <script src="/assets/js/site.js?v=%(ver)s" defer></script>
 </body>
 </html>
-""" % dict(title=esc(title), desc=esc(desc), robots=robots, url=url, image=image, gsc=gsc, ld=ld, ga=ga, ver=VER,
+""" % dict(title=esc(title), desc=esc(desc), robots=robots, url=url, canon=("" if path.endswith(".html") else '<link rel="canonical" href="%s">\n<link rel="alternate" hreflang="en-ae" href="%s">\n<link rel="alternate" hreflang="x-default" href="%s">' % (url, url, url)), image=image, gsc=gsc, ld=ld, ga=ga, ver=VER,
            bodycls="page-light" if light else "", header=header(path), body=body, footer=footer(), ogt=og_type)
     write(path, doc)
     if not noindex:
