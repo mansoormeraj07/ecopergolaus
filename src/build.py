@@ -90,8 +90,9 @@ def header(path):
 def footer():
     pl = "".join('<li><a href="/pergolas/%s/">%s</a></li>' % (p["slug"], esc(p["short"])) for p in PERGOLAS)
     sv = "".join('<li><a href="/services/%s/">%s</a></li>' % (s["slug"], esc(s["short"])) for s in SERVICES[:6])
-    sis = " · ".join('<a href="%s" rel="noopener">%s</a>' % (u, n) for n, u in SITE["sister"])
-    return """<footer class="site-footer"><div class="wrap">
+    sis = " · ".join('<a href="%s" rel="noopener">%s</a>' % (u, n) for n, u in SITE["sister"] if "ecopergola.ae" not in u)
+    return """<aside class="mainsite" aria-label="Our main website"><div class="wrap"><p><b>Eco Pergola's main website is <a href="https://ecopergola.ae/">ecopergola.ae</a>.</b> This site, ecopergola.us, is one of our sister sites. For our full range of <a href="https://ecopergola.ae/services/pergola-dubai">pergolas in Dubai</a>, completed <a href="https://ecopergola.ae/projects">projects</a> and the latest <a href="https://ecopergola.ae/guides">guides</a>, visit ecopergola.ae.</p></div></aside>
+<footer class="site-footer"><div class="wrap">
 <div class="f-top">
 <div>%s
 <p>Pergolas, aluminium and glass works designed, fabricated and installed by our own team from Al Quoz, Dubai.</p>
@@ -103,7 +104,7 @@ def footer():
 <div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/projects/">Projects</a></li><li><a href="/areas/">Areas we serve</a></li><li><a href="/guides/">Guides</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy</a></li></ul></div>
 </div>
 <div class="f-big" aria-hidden="true">Eco Pergola</div>
-<div class="f-bottom"><span>&copy; <span data-year>%s</span> %s. All rights reserved.</span><span>Also: %s</span><span>Developed by <a href="https://heptix.ae/" target="_blank" rel="noopener">Heptix Technologies</a> &middot; <a href="tel:+971589021050">+971 58 902 1050</a></span></div>
+<div class="f-bottom"><span>&copy; <span data-year>%s</span> %s. All rights reserved.</span><span>Main website: <a href="https://ecopergola.ae/">ecopergola.ae</a> · Sister brand: %s</span><span>Developed by <a href="https://heptix.ae/" target="_blank" rel="noopener">Heptix Technologies</a> &middot; <a href="tel:+971589021050">+971 58 902 1050</a></span></div>
 </div></footer>
 <a class="fab" href="%s" aria-label="Chat on WhatsApp" rel="noopener">%s</a>
 <nav class="mbar" aria-label="Quick contact"><a href="tel:%s">%sCall</a><a class="wa" href="%s" rel="noopener">%sWhatsApp</a><a href="/contact/">%sQuote</a></nav>""" % (
@@ -129,6 +130,7 @@ def org_schema():
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00"}],
         "areaServed": [{"@type": "City", "name": "Dubai"}, {"@type": "Country", "name": "United Arab Emirates"}],
         "sameAs": [u for _, u in SITE["sister"]],
+        "parentOrganization": {"@type": "Organization", "name": "Eco Pergola", "url": "https://ecopergola.ae/"},
         "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": n}
                            for n in ["ISO 9001:2015", "ISO 14001:2015", "ISO 45001:2018"]],
     }
@@ -285,6 +287,20 @@ def build_home():
   <div data-reveal style="--d:.2s"><p class="lead">We are an aluminium and glass contractor based in Al Quoz Industrial Area 3. We measure, draw, fabricate, powder coat and install, so the people who visit your villa are the people who build your pergola.</p>
   <p>Our pergolas sit over pool decks in Dubai Hills, roof terraces in the Marina and restaurant terraces across the city. We also make the doors, windows, glass balustrades and skylights around them, so everything matches.</p>
   <a class="link-arrow" href="/about/">About the company %(arrow)s</a></div>
+</div></section>
+
+<section class="sec sec--sand"><div class="wrap split-2">
+  <div><span class="eyebrow">Our main website</span><h2 data-lines>Eco Pergola UAE:<br><em>ecopergola.ae</em></h2></div>
+  <div data-reveal style="--d:.2s"><p class="lead">The main website of Eco Pergola is <a href="https://ecopergola.ae/">ecopergola.ae</a>. This site and our other sister sites are run by the same company, Eco Pergola Technical Services LLC in Al Quoz, Dubai.</p>
+  <p>On the main site you will find every service we offer, all completed projects with photos, and new guides each month:</p>
+  <ul>
+  <li><a href="https://ecopergola.ae/services/pergola-dubai">Pergola company in Dubai</a>: design, fabrication and installation</li>
+  <li><a href="https://ecopergola.ae/services/louvered-pergola-dubai">Louvered pergolas in Dubai</a> with adjustable aluminium roof blades</li>
+  <li><a href="https://ecopergola.ae/services/motorized-pergola-dubai">Motorised pergolas</a>, <a href="https://ecopergola.ae/services/glass-roof-pergola-dubai">glass roof pergolas</a> and <a href="https://ecopergola.ae/services/car-parking-pergola-dubai">car parking shades</a></li>
+  <li><a href="https://ecopergola.ae/projects">Completed pergola, glass and aluminium projects</a> across the UAE</li>
+  <li><a href="https://ecopergola.ae/guides">Pergola guides</a> on cost, approvals and maintenance</li>
+  </ul>
+  <a class="btn" href="https://ecopergola.ae/">Visit ecopergola.ae %(arrow)s</a></div>
 </div></section>
 
 <section class="sec sec--tight" style="padding-top:0"><div class="wrap">
