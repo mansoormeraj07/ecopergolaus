@@ -10,6 +10,20 @@ RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteCond %{REQUEST_URI} !^/\.well-known/
 RewriteRule ^(.*)$ https://ecopergola.us/$1 [R=301,L]
+# Old PHP site URLs (pre Dec 2026) -> new pages, query string dropped (fixes GSC "Duplicate without user-selected canonical")
+RewriteRule ^index\.php$ https://ecopergola.us/? [R=301,L,NC]
+RewriteRule ^about(-us)?\.php$ https://ecopergola.us/about/? [R=301,L,NC]
+RewriteRule ^contact(-us)?\.php$ https://ecopergola.us/contact/? [R=301,L,NC]
+RewriteRule ^(projects?|project-details|gallery)\.php$ https://ecopergola.us/projects/? [R=301,L,NC]
+RewriteRule ^(products?|product-details|pergolas?)\.php$ https://ecopergola.us/pergolas/? [R=301,L,NC]
+RewriteRule ^(services?|service-details)\.php$ https://ecopergola.us/services/? [R=301,L,NC]
+RewriteRule ^(blogs?|blog-details|news)\.php$ https://ecopergola.us/guides/? [R=301,L,NC]
+RewriteCond %{REQUEST_URI} !^/send\.php$ [NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^[^/]+\.php$ https://ecopergola.us/? [R=301,L,NC]
+# /index.html and /dir/index.html -> clean directory URL
+RewriteCond %{THE_REQUEST} \s/+((?:[^\s?]*/)?)index\.html[\s?] [NC]
+RewriteRule ^ https://ecopergola.us/%1 [R=301,L]
 # Add trailing slash to directory-style URLs
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_URI} !(\.[a-z0-9]{2,5}|/)$ [NC]
