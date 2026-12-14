@@ -472,11 +472,11 @@ def build_guides():
         body = phero(t, g["h1"], g["summary"], g["img"], g["alt"], "Guide · " + datetime.date.fromisoformat(g["date"]).strftime("%d %b %Y")) + """
 <section class="sec"><div class="wrap layout"><article class="prose">%s%s<p class="muted" style="margin-top:3em">Written by the Eco Pergola team, Al Quoz, Dubai. Last updated <time datetime="%s">%s</time>.</p></article>%s</div></section>
 <section class="sec sec--sand"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Keep reading</span><h2>More <em>guides</em></h2></div></div><div class="glist">%s</div></div></section>%s""" % (
-            bodyhtml, ae_link(g["slug"], "Related reading: the"), g.get("updated", g["date"]), datetime.date.fromisoformat(g.get("updated", g["date"])).strftime("%d %B %Y"), aside, more, cta())
+            bodyhtml + (faq_html(g["faqs"]) if g.get("faqs") else ""), ae_link(g["slug"], "Related reading: the"), g.get("updated", g["date"]), datetime.date.fromisoformat(g.get("updated", g["date"])).strftime("%d %B %Y"), aside, more, cta())
         art = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"], "image": img(g["img"]),
                "datePublished": g["date"], "dateModified": g.get("updated", g["date"]), "author": {"@type": "Organization", "name": "Eco Pergola", "url": BASE + "/"},
                "publisher": {"@id": BASE + "/#business"}, "mainEntityOfPage": BASE + path}
-        page(path, g["title"] + " | Eco Pergola" if len(g["title"]) <= 46 else g["title"], g["desc"], body, schema=[art, crumbs_schema(t)], image=img(g["img"]), prio="0.6", og_type="article")
+        page(path, g["title"] + " | Eco Pergola" if len(g["title"]) <= 46 else g["title"], g["desc"], body, schema=[art, crumbs_schema(t)] + ([faq_schema(g["faqs"])] if g.get("faqs") else []), image=img(g["img"]), prio="0.6", og_type="article")
 
 def build_projects():
     trail = [("Home", "/"), ("Projects", "/projects/")]

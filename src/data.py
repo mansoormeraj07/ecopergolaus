@@ -255,8 +255,8 @@ PERGOLAS = [
   {
     "slug": "car-parking-pergola-dubai",
     "short": "Car parking pergolas",
-    "title": "Car Parking Pergola Dubai | Aluminium Carport Shades",
-    "desc": "Aluminium car parking pergolas and carport shades for Dubai villas and buildings. Slatted or solid roofs, any powder-coat colour. Free site visit.",
+    "title": "Car Parking Shade Dubai | Aluminium Carport Pergolas",
+    "desc": "Aluminium car parking shades and carport pergolas for Dubai villas and buildings: slatted, solid or glass roofs sized for wind. Free site visit and quote.",
     "h1": "Car parking pergolas<br>that <em>match</em> the house",
     "lead": "A cleaner, longer-lasting alternative to fabric car shades. Aluminium slatted or solid roofs, sized for wind and finished to match your villa.",
     "img": "carpark", "alt": "Aluminium canopy at a building entrance in Dubai",
@@ -272,10 +272,21 @@ PERGOLAS = [
 </ul>
 <h2>Structure and approvals</h2>
 <p>Driveway pergolas often need long spans so you can open doors and turn easily. We size posts and beams for that span and for local wind, and anchor them into the slab or new footings. Car parking structures are visible from the street, so community approval is common. We prepare the drawings for your submission.</p>
+<h2>Aluminium or fabric: an honest comparison</h2>
+<p>Fabric shades (PVC or HDPE membranes on steel frames) are the usual low-cost option, and for a rented villa or a temporary car park they can make sense. For a home you plan to stay in, the differences add up over the years:</p>
+<ul>
+<li><strong>Lifespan in UAE sun.</strong> Fabric fades and loses tension and usually needs replacing after a few summers. Powder-coated aluminium keeps its shape and colour and does not need repainting.</li>
+<li><strong>Wind.</strong> A loose membrane flaps and pulls on its fixings in a shamal. An aluminium roof is a rigid structure, with posts and anchors sized for wind at your site.</li>
+<li><strong>Rain and mess.</strong> Most fabric lets some water through and collects sand in the sag. A solid aluminium roof sends rain to a hidden gutter, and slats or panels rinse clean.</li>
+<li><strong>Looks.</strong> A driveway shade is the first thing visitors see. Aluminium can match the colour of your gate, windows and <a href="/pergolas/aluminium-pergola-dubai/">garden pergola</a>, so the front of the villa looks finished.</li>
+</ul>
+<p>Aluminium costs more on day one. What a car parking pergola costs depends on the span, the roof type and the finish; our <a href="/guides/pergola-cost-dubai/">pergola cost guide</a> explains each factor.</p>
 <h2>Useful extras</h2>
 <ul class="chips"><li>LED downlights</li><li>Hidden gutters and downpipes</li><li>Wood-effect finish</li><li>Side screens</li><li>Multiple bays</li></ul>
 """,
     "faqs": [
+      ("Is an aluminium car shade better than a fabric one?", "For a home you will stay in, usually yes. Aluminium does not fade, sag or tear, copes better with wind and can keep off rain with a solid roof. Fabric is cheaper at the start and can suit a short-term or temporary need."),
+      ("Do I need community approval for a car parking shade?", "Often yes, because a driveway structure is visible from the street. Rules vary by community; our pergola approval guide explains the usual steps, and we prepare the drawings for your submission."),
       ("How many cars can one pergola cover?", "As many as your plot allows. We design single, double and multi-bay structures, keeping posts out of the way of doors and turning space."),
       ("Can you build car parking pergolas for buildings and offices?", "Yes. We also build canopies and shade structures for commercial and residential buildings."),
     ] + GENERAL_FAQ[1:4],
@@ -645,9 +656,10 @@ GUIDES = [
   {
     "slug": "pergola-maintenance-dubai", "date": "2026-12-07", "img": "motorized",
     "alt": "Motorised louvered aluminium pergola over a villa patio",
-    "title": "Pergola Maintenance in Dubai Heat, Dust and Humidity",
+    "updated": "2026-12-14",
+    "title": "Pergola Maintenance & Repair in Dubai: A Care Guide",
     "h1": "Looking after a pergola<br>in Dubai <em>heat</em> and dust",
-    "desc": "Simple maintenance for aluminium and louvered pergolas in Dubai: cleaning blades and gutters, checking motors and seals, and when to call for a service.",
+    "desc": "How to look after an aluminium or louvered pergola in Dubai: cleaning blades and gutters, coastal salt, motors and seals, and signs it needs a repair.",
     "summary": "A short routine that keeps blades, gutters and motors working.",
     "body": """
 <p>Aluminium pergolas need far less care than timber, but sand, humidity and the odd heavy shower still take their toll if nothing is done. A short routine keeps everything working.</p>
@@ -655,11 +667,20 @@ GUIDES = [
 <ul><li>Rinse the blades or roof with water, especially after dusty or windy days</li><li>Open louvered blades fully and rinse along the drainage channels</li><li>Wipe the posts and beams with a soft cloth and mild soapy water</li></ul>
 <h2>Before the winter rains</h2>
 <ul><li>Check gutters and downpipes are clear of sand and leaves</li><li>Run the roof through a full open and close cycle and listen for strain</li><li>Test the rain sensor if you have one</li></ul>
+<h2>Near the sea: rinse more often</h2>
+<p>On the Palm, in Dubai Marina and in other waterfront homes, salt settles on the frame along with the dust. Powder-coated aluminium resists it well, but salt left in place for months can mark the finish and stiffen moving parts. Rinse with fresh water more often than an inland villa would, and pay attention to fixings, blade pivots and the bottom of the posts. See our notes for <a href="/areas/palm-jumeirah/">Palm Jumeirah</a> homes.</p>
+<h2>Motors, sensors and lighting</h2>
+<p>On a <a href="/pergolas/motorized-pergola-dubai/">motorised pergola</a>, the motor and sensors sit inside the frame, so most care is about keeping water and dirt away from them. Run the roof through a full cycle every week or two, even in the hot months when you leave it closed, so the pivots do not stiffen. Keep the rain sensor free of dust, as a dirty sensor can close the roof when it is not raining, or miss a shower. If LED strips flicker, switch them off and have the connection checked rather than leaving them on.</p>
 <h2>Avoid</h2>
-<ul><li>Abrasive pads and solvent cleaners, which damage powder coating</li><li>Pressure washers aimed directly at seals and motor housings</li></ul>
+<ul><li>Abrasive pads and solvent cleaners, which damage powder coating</li><li>Pressure washers aimed directly at seals and motor housings</li><li>Forcing blades by hand on a motorised roof, which can strain the drive</li><li>Hanging plants, fans or heaters from the blades unless the system was designed for them</li></ul>
 <h2>When to call for a service</h2>
-<p>If blades stop moving together, the motor sounds strained, water drips where it did not before, or LED strips fail, it is time for a check. We service louvre motors, seals, gutters and lighting, and recoat or replace damaged parts, including on pergolas installed by other companies. <a href="/contact/">Contact us</a>.</p>
+<p>If blades stop moving together, the motor sounds strained, water drips where it did not before, or LED strips fail, it is time for a check. We service louvre motors, seals, gutters and lighting, and recoat or replace damaged parts, including on pergolas installed by other companies. Send photos or a short video on WhatsApp and we can usually tell you what is wrong before we visit, or <a href="/contact/">contact us</a>. If you are still choosing a roof, our <a href="/pergolas/louvered-pergola-dubai/">louvered pergola</a> page explains how the blades and hidden gutters work.</p>
 """,
+    "faqs": [
+      ("How often should a louvered pergola be serviced?", "Regular rinsing at home does most of the work. A professional check once a year, ideally before the winter rains, is enough for most villas. Coastal or very dusty sites benefit from more frequent checks."),
+      ("Can you repair a pergola that another company installed?", "Yes. We service louvre motors, seals, gutters and lighting, and recoat or replace damaged aluminium parts, including on pergolas installed by other companies."),
+      ("Why does my louvered roof leak when the blades are closed?", "The usual causes are gutters or downpipes blocked with sand and leaves, worn blade seals, or blades that no longer close fully. Clear the gutters first; if it still leaks, book a check."),
+    ],
   },
   {
     "slug": "pergola-ideas-dubai-villas", "date": "2026-12-07", "img": "patio_pool",

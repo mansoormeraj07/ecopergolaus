@@ -83,6 +83,8 @@ Each run appends a line to `docs/SEO-LOG.md`.
 
 Topics competitors cover that we should add (from 2026-12-08 check): pergola design trends 2027, retractable roof vs louvered roof comparison, pergola for small balconies.
 
+Added 2026-12-14 (competitor check: almada-me, dubaiclean, Dubizzle car-shade guide, Technal): recoating or repainting an old aluminium pergola ("pergola painting dubai"), louvre roof seals and leaks before the rainy season, tensile/fabric vs aluminium car shades for building car parks.
+
 New area pages to add over time (with real local notes): Al Barsha, Tilal Al Ghaf, Mudon,
 Al Furjan, The Springs & Meadows, Jumeirah Village, Business Bay, Abu Dhabi, Sharjah.
 
