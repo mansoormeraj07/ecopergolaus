@@ -55,6 +55,8 @@ NAV = [
 ]
 
 SITEMAP = []  # (path, priority)
+HASHES = {}  # path -> md5 of the built page, for honest <lastmod> dates
+LASTMOD_FILE = os.path.join(SRC, "lastmod.json")
 
 def logo():
     return ('<a class="logo" href="/" aria-label="Eco Pergola home">%s<span>Eco Pergola<small>Dubai · Since 2015</small></span></a>' % SVG["mark"]) if False else \
@@ -196,6 +198,7 @@ def page(path, title, desc, body, schema=None, image=None, light=False, noindex=
     write(path, doc)
     if not noindex:
         SITEMAP.append((path, prio))
+        HASHES[path] = hashlib.md5(doc.encode("utf-8")).hexdigest()
 
 def write(path, content):
     if path.endswith("/"):
@@ -565,7 +568,12 @@ def build_static():
     for f in os.listdir(os.path.join(SRC, "static")):
         shutil.copy(os.path.join(SRC, "static", f), os.path.join(OUT, f))
     # sitemap
-    urls = "".join("<url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>\n" % (BASE, p, TODAY, pr) for p, pr in SITEMAP)
+    # lastmod changes only when a page's HTML changes (stored in src/lastmod.json), so search engines can trust it
+    old = json.load(open(LASTMOD_FILE)) if os.path.exists(LASTMOD_FILE) else {}
+    new = {p: (old[p] if p in old and old[p][0] == HASHES[p] else [HASHES[p], TODAY]) for p, _ in SITEMAP}
+    with open(LASTMOD_FILE, "w") as fh:
+        json.dump(new, fh, indent=1, sort_keys=True)
+    urls = "".join("<url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>\n" % (BASE, p, new[p][1], pr) for p, pr in SITEMAP)
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % urls)
     write("/robots.txt", "User-agent: *\nAllow: /\nDisallow: /send.php\nDisallow: /thank-you/\n\nSitemap: %s/sitemap.xml\n" % BASE)
     write("/site.webmanifest", json.dumps({"name": "Eco Pergola", "short_name": "Eco Pergola", "start_url": "/", "display": "standalone",

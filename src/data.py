@@ -534,6 +534,43 @@ AREAS = [
 # ---------------------------------------------------------------------------
 GUIDES = [
   {
+    "slug": "choose-pergola-installation-company-dubai", "date": "2026-12-16", "img": "pergola",
+    "alt": "Installed grey aluminium louvered pergola over a villa patio in Dubai",
+    "title": "How to Choose a Pergola Installation Company in Dubai",
+    "h1": "How to choose a<br>pergola <em>installer</em> in Dubai",
+    "desc": "Nine questions to ask before you hire a pergola installation company in Dubai: workshop, site survey, wind design, approvals, motors, quote and aftercare.",
+    "summary": "Nine questions that separate a good pergola installer from a risky one, before you pay a deposit.",
+    "body": """
+<p>Most pergola problems in Dubai do not come from the product. They come from the installation: a post anchored into a weak slab, a gutter that drains onto the neighbour's wall, a motor nobody can service a year later. Choosing who installs your pergola matters as much as choosing the roof. These are the questions we would ask if we were in your place.</p>
+<h2 id="workshop">1. Do they fabricate it themselves?</h2>
+<p>An installer with its own workshop can cut the system to your exact measurements, change a colour or a post position, and replace a damaged part later. A company that only resells a fixed kit has less room to adjust. Ask where the aluminium is cut and powder coated, and whether you can visit.</p>
+<h2 id="crew">2. Who actually installs it?</h2>
+<p>Ask whether their own team does the installation or whether it is subcontracted. The people who fabricated the frame know how it goes together, and one company stays responsible from drawing to handover.</p>
+<h2 id="survey">3. Did they visit before quoting?</h2>
+<p>A price given over the phone is a guess. A proper quote follows a site survey: measuring the area, checking the slab or ground, finding fixing points, the nearest power for motors and lighting, and where rainwater will go.</p>
+<h2 id="wind">4. How did they size the posts and anchors?</h2>
+<p>Dubai roofs and open plots see strong gusts, especially during shamal winds. On a rooftop or an exposed garden, ask how the beam depth, post size and anchors were chosen for your site. A good installer explains it in plain words.</p>
+<h2 id="approval">5. Will they prepare the approval drawings?</h2>
+<p>Most Dubai master communities ask for drawings before work starts. An installer that prepares them saves you weeks. Our <a href="/guides/pergola-approval-noc-dubai/">approval guide</a> explains the usual steps.</p>
+<h2 id="system">6. Which system and motor are they using?</h2>
+<p>For a <a href="/pergolas/louvered-pergola-dubai/">louvered</a> or <a href="/pergolas/motorized-pergola-dubai/">motorised pergola</a>, ask for the name of the profile system and the motor, and whether spare parts are available locally. You want parts you can still get in five years.</p>
+<h2 id="quote">7. Is the quote itemised?</h2>
+<p>A fair quote lists the roof, motors, sensors, lighting, screens, glass and installation separately, with a drawing. That lets you compare companies properly and drop extras you do not need. Our <a href="/guides/pergola-cost-dubai/">cost guide</a> explains what moves the price.</p>
+<h2 id="portfolio">8. Can you see real projects?</h2>
+<p>Ask for photos of finished work similar to yours, ideally in your community, and look at details: how the gutters are hidden, how the posts meet the floor, how neat the cabling is. You can browse ours on the <a href="/projects/">projects page</a>.</p>
+<h2 id="aftercare">9. What happens after handover?</h2>
+<p>Ask who you call if the roof leaks or a motor stops, how quickly they respond, and whether they offer servicing. Read our <a href="/guides/pergola-maintenance-dubai/">maintenance guide</a> to see what a pergola needs over the years.</p>
+<h2 id="us">How we work</h2>
+<p>Eco Pergola has designed, fabricated and installed aluminium and glass works in the UAE for more than ten years. We fabricate in our own workshop in Al Quoz Industrial Area 3, install with our own crew, prepare the drawings for community approval, and work with established systems such as Schüco, Gutmann and Alumil. Every quote follows a free site visit and comes itemised with a drawing.</p>
+<p>Ready to compare? <a href="/contact/">Book a free site visit</a>, or send photos of your space on WhatsApp for an early budget range.</p>
+""",
+    "faqs": [
+      ("How long does pergola installation take in Dubai?", "Once the design is approved, fabrication usually takes a few weeks and installation on site takes a few days, depending on size, roof type and access. Community approval, if needed, comes before that."),
+      ("Do I need approval to install a pergola in my community?", "In most Dubai master communities, yes. The community normally asks for drawings before work starts. We prepare these drawings as part of our process."),
+      ("Is the site visit free?", "Yes. We visit, measure and advise free of charge, then send a written, itemised quote with a drawing."),
+    ],
+  },
+  {
     "slug": "bioclimatic-pergola-dubai", "date": "2026-12-08", "img": "louvered",
     "alt": "Bioclimatic louvered aluminium pergola with LED lighting over a terrace in Dubai",
     "title": "Bioclimatic Pergola in Dubai: How It Works",
@@ -732,5 +769,6 @@ AE_LINKS = {
     "louvered-vs-fixed-pergola": ("/guides/louvered-vs-fixed-roof-pergola", "louvered vs fixed roof comparison on ecopergola.ae"),
     "pergola-approval-noc-dubai": ("/guides/pergola-approval-dubai-communities", "community-by-community approval notes on ecopergola.ae"),
     "pergola-maintenance-dubai": ("/guides/motorized-pergola-maintenance-dubai", "motorised pergola maintenance guide on ecopergola.ae"),
+    "choose-pergola-installation-company-dubai": ("/services/pergola-dubai", "pergola installation in Dubai by Eco Pergola, on our main website"),
     "pergola-ideas-dubai-villas": ("/guides/best-pergola-for-dubai", "guide to choosing the best pergola for Dubai on ecopergola.ae"),
 }

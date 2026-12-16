@@ -69,6 +69,7 @@ Each run appends a line to `docs/SEO-LOG.md`.
 | # | Target date | Topic | Main keyword |
 |---|---|---|---|
 | 1 | 2026-12-08 ✅ | Bioclimatic pergola: what it is and how it works | bioclimatic pergola dubai |
+| 1b | 2026-12-16 ✅ | How to choose a pergola installation company in Dubai | pergola installation dubai |
 | 2 | 2027-01-04 | Zip screens for pergolas: shade, privacy and insects | pergola zip screens dubai |
 | 3 | 2027-01-18 | Glass room vs pergola with glass sides | glass room dubai |
 | 4 | 2027-02-01 | Roof terrace pergolas: wind, fixings and approvals | rooftop pergola dubai |
