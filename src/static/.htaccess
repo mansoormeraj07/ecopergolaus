@@ -10,6 +10,9 @@ RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteCond %{REQUEST_URI} !^/\.well-known/
 RewriteRule ^(.*)$ https://ecopergola.us/$1 [R=301,L]
+# Old site's ?lang=en / ?lang=ar on any page -> same page without the query (GSC duplicates)
+RewriteCond %{QUERY_STRING} (^|&)lang= [NC]
+RewriteRule ^(.*)$ https://ecopergola.us/$1? [R=301,L]
 # Old PHP site URLs (pre Dec 2026) -> new pages, query string dropped (fixes GSC "Duplicate without user-selected canonical")
 RewriteRule ^index\.php$ https://ecopergola.us/? [R=301,L,NC]
 RewriteRule ^about(-us)?\.php$ https://ecopergola.us/about/? [R=301,L,NC]
