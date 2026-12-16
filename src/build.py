@@ -366,14 +366,15 @@ def build_home():
 %(marquee)s
 
 <section class="sec"><div class="wrap split-2">
-  <div><span class="eyebrow">Guides</span><h2 data-lines>Before you <em>buy</em></h2><p class="lead" data-reveal>Straight answers on cost, approvals and which roof suits you.</p><a class="link-arrow" href="/guides/">All guides %(arrow)s</a></div>
+  <div><span class="eyebrow">Guides</span><h2 data-lines>Before you <em>buy</em></h2><p class="lead" data-reveal>Straight answers on cost, approvals and which roof suits you.</p><ul class="guide-links" style="margin:1.2em 0 1.6em;padding-left:1.1em;line-height:1.9">%(glinks)s</ul><a class="link-arrow" href="/guides/">All guides %(arrow)s</a></div>
   <div data-reveal>%(faq)s</div>
 </div></section>
 
 %(cta)s
 """ % dict(hero=img("waterfront"), louvres=louvres, blades=blades, arrow=SVG["arrow"], wa=SITE["wa"], waicon=SVG["wa"],
            phone=SITE["phone_display"], cards=cards, process=process_html(), proj=proj, lifestyle=img("patio_pool"),
-           marquee=marquee(), faq=faq_html(GENERAL_FAQ, "Common questions"), cta=cta())
+           marquee=marquee(), faq=faq_html(GENERAL_FAQ, "Common questions"), cta=cta(),
+           glinks="".join('<li><a href="/guides/%s/">%s</a></li>' % (g["slug"], esc(g["title"])) for g in GUIDES))
     page("/", "Pergolas Dubai | Louvered & Aluminium Pergolas | Eco Pergola",
          "Louvered, motorised, glass-roof and fixed aluminium pergolas in Dubai, made in Al Quoz and fitted by our own crew. Free site visit: +971 55 339 9107.",
          body, schema=[faq_schema(GENERAL_FAQ), {"@context": "https://schema.org", "@type": "WebSite", "name": "Eco Pergola", "url": BASE + "/"}],

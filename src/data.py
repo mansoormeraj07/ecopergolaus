@@ -534,6 +534,43 @@ AREAS = [
 # ---------------------------------------------------------------------------
 GUIDES = [
   {
+    "slug": "pergola-zip-screens-dubai", "date": "2026-12-16", "img": "motorized",
+    "alt": "Motorised louvered aluminium pergola over a villa terrace, ready for side zip screens",
+    "title": "Zip Screens for Pergolas in Dubai: Shade, Privacy, Insects",
+    "h1": "Zip screens for<br>pergolas in <em>Dubai</em>",
+    "desc": "How pergola zip screens work, what they do against low sun, dust, wind, mosquitoes and neighbours, which fabric to choose, and when glass is a better fit.",
+    "summary": "Vertical screens that close the sides of a pergola against low sun, dust, insects and prying eyes.",
+    "body": """
+<p>A pergola roof handles the midday sun. The problem in Dubai is often the side: low sun in the late afternoon, sand blown in on a windy day, mosquitoes after sunset, or a neighbour's window looking straight onto the terrace. Zip screens close those sides without building walls.</p>
+<h2 id="what">What a zip screen is</h2>
+<p>A zip screen is a vertical fabric blind that runs down between two side channels. A zip-like strip is welded along both edges of the fabric and locks into the channels, so the screen stays taut and does not flap or leave a gap at the sides, unlike an ordinary roller blind. The roller sits in a box at the top, usually hidden in or under the pergola beam, and a motor raises and lowers it.</p>
+<h2 id="why">What it does on a Dubai terrace</h2>
+<ul>
+<li><strong>Low sun:</strong> blocks the hot western sun that slides under the roof after 3 pm.</li>
+<li><strong>Dust and sand:</strong> keeps most blown sand off cushions and floors on windy days.</li>
+<li><strong>Insects:</strong> a closed screen with its edges locked in the channels keeps most mosquitoes out in the evening.</li>
+<li><strong>Privacy:</strong> closes off the view from neighbouring villas, roads or towers.</li>
+<li><strong>Heat:</strong> stopping sun before it hits the floor and walls keeps the space under the pergola cooler.</li>
+</ul>
+<h2 id="fabric">Choosing the fabric</h2>
+<p>Screens come in different openness levels. A more open weave keeps the view and lets the breeze through while cutting glare. A tighter weave gives more privacy and shade but blocks more of the view. Darker colours usually let you see out better than light ones. Ask for samples and look at them on site, at the time of day you will use the terrace.</p>
+<h2 id="motor">Motors and controls</h2>
+<p>On a <a href="/pergolas/motorized-pergola-dubai/">motorised pergola</a>, the screens can run on the same remote, wall switch or app as the roof. A wind sensor can raise them automatically in strong gusts. Plan the cabling before the pergola is installed, so nothing runs along the posts later.</p>
+<h2 id="wind">Wind and size limits</h2>
+<p>Every screen has a maximum width and drop, and a wind rating. On roof terraces and open sea-facing plots, wide openings may need to be split into two screens with an extra post. A good installer checks this at the site visit rather than after the screens arrive.</p>
+<h2 id="glass">Zip screens or glass sides?</h2>
+<p>Zip screens are lighter, cheaper and roll away completely, so the terrace still feels open. Sliding or guillotine glass keeps out more wind and noise and makes the pergola usable as a winter room, especially with heaters. Many villas use both: glass on the windward side, screens on the others. Our <a href="/guides/pergola-ideas-dubai-villas/">pergola ideas guide</a> shows a few layouts.</p>
+<h2 id="care">Looking after them</h2>
+<p>Lower the screens now and then and brush or rinse off the dust with plain water. Raise them only when dry, and raise them in strong wind unless a sensor does it for you. See our <a href="/guides/pergola-maintenance-dubai/">maintenance guide</a> for the rest of the pergola.</p>
+<p>Thinking of adding screens to a new or existing pergola? <a href="/contact/">Book a free site visit</a> and we will measure each side and show you fabric samples.</p>
+""",
+    "faqs": [
+      ("Can zip screens be added to an existing pergola?", "Usually yes, as long as there is a solid beam or frame to fix the top box to and a straight post or wall for the side channels. We check this at the site visit."),
+      ("Do zip screens keep out mosquitoes?", "When closed, the fabric edges lock into the side channels, so there is no gap at the sides. With a good seal at the bottom, they keep most insects out."),
+      ("Are zip screens waterproof?", "Most zip screen fabrics are designed for sun, wind and insects, not heavy rain. For rain and winter use, glass sides are the better choice."),
+    ],
+  },
+  {
     "slug": "choose-pergola-installation-company-dubai", "date": "2026-12-16", "img": "pergola",
     "alt": "Installed grey aluminium louvered pergola over a villa patio in Dubai",
     "title": "How to Choose a Pergola Installation Company in Dubai",
@@ -770,5 +807,6 @@ AE_LINKS = {
     "pergola-approval-noc-dubai": ("/guides/pergola-approval-dubai-communities", "community-by-community approval notes on ecopergola.ae"),
     "pergola-maintenance-dubai": ("/guides/motorized-pergola-maintenance-dubai", "motorised pergola maintenance guide on ecopergola.ae"),
     "choose-pergola-installation-company-dubai": ("/services/pergola-dubai", "pergola installation in Dubai by Eco Pergola, on our main website"),
+    "pergola-zip-screens-dubai": ("/services/motorized-pergola-dubai", "motorised pergola options on ecopergola.ae"),
     "pergola-ideas-dubai-villas": ("/guides/best-pergola-for-dubai", "guide to choosing the best pergola for Dubai on ecopergola.ae"),
 }
